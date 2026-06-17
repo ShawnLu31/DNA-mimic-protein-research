@@ -1,0 +1,343 @@
+model_name,feature_name,feature_hash,status,timestamp,reason
+LR,de_ratio_only,858462,done,2026-06-03T22:07:12,
+LR,spatial_only,8ab7dd,done,2026-06-03T22:07:22,
+LR,neg_dist_only,85b63d,done,2026-06-03T22:07:33,
+LR,helical_only,476f82,done,2026-06-03T22:07:44,
+LR,rdpfp_hist,c2392c,done,2026-06-03T22:08:28,
+LR,rdpfp_gaussian,1751dc,done,2026-06-03T22:09:27,
+LR,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:09:39,
+LR,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:09:54,
+LR,de_ratio_helical,32e6a6,done,2026-06-03T22:10:03,
+LR,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:10:44,
+LR,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:13:16,
+LR,significant_single_t_p,b431c5,done,2026-06-03T22:13:27,
+LR,significant_single_mw_p,b9e444,done,2026-06-03T22:13:37,
+LR,select freq >=0.3,348fb6,done,2026-06-03T22:13:48,
+LR,select freq >=0.4,b5d419,done,2026-06-03T22:13:58,
+LR,select freq >=0.5,e92c19,done,2026-06-03T22:14:09,
+SVM,de_ratio_only,858462,done,2026-06-03T22:14:19,
+SVM,spatial_only,8ab7dd,done,2026-06-03T22:14:29,
+SVM,neg_dist_only,85b63d,done,2026-06-03T22:14:39,
+SVM,helical_only,476f82,done,2026-06-03T22:14:49,
+SVM,rdpfp_hist,c2392c,done,2026-06-03T22:15:01,
+SVM,rdpfp_gaussian,1751dc,done,2026-06-03T22:15:12,
+SVM,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:15:23,
+SVM,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:15:33,
+SVM,de_ratio_helical,32e6a6,done,2026-06-03T22:15:43,
+SVM,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:15:55,
+SVM,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:16:10,
+SVM,significant_single_t_p,b431c5,done,2026-06-03T22:16:20,
+SVM,significant_single_mw_p,b9e444,done,2026-06-03T22:16:30,
+SVM,select freq >=0.3,348fb6,done,2026-06-03T22:16:41,
+SVM,select freq >=0.4,b5d419,done,2026-06-03T22:16:51,
+SVM,select freq >=0.5,e92c19,done,2026-06-03T22:17:01,
+RF,de_ratio_only,858462,done,2026-06-03T22:17:20,
+RF,spatial_only,8ab7dd,done,2026-06-03T22:17:40,
+RF,neg_dist_only,85b63d,done,2026-06-03T22:18:01,
+RF,helical_only,476f82,done,2026-06-03T22:18:22,
+RF,rdpfp_hist,c2392c,done,2026-06-03T22:18:44,
+RF,rdpfp_gaussian,1751dc,done,2026-06-03T22:19:06,
+RF,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:19:27,
+RF,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:19:48,
+RF,de_ratio_helical,32e6a6,done,2026-06-03T22:20:08,
+RF,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:20:30,
+RF,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:20:56,
+RF,significant_single_t_p,b431c5,done,2026-06-03T22:21:16,
+RF,significant_single_mw_p,b9e444,done,2026-06-03T22:21:36,
+RF,select freq >=0.3,348fb6,done,2026-06-03T22:21:56,
+RF,select freq >=0.4,b5d419,done,2026-06-03T22:22:16,
+RF,select freq >=0.5,e92c19,done,2026-06-03T22:22:35,
+DT,de_ratio_only,858462,done,2026-06-03T22:22:45,
+DT,spatial_only,8ab7dd,done,2026-06-03T22:22:55,
+DT,neg_dist_only,85b63d,done,2026-06-03T22:23:05,
+DT,helical_only,476f82,done,2026-06-03T22:23:15,
+DT,rdpfp_hist,c2392c,done,2026-06-03T22:23:27,
+DT,rdpfp_gaussian,1751dc,done,2026-06-03T22:23:39,
+DT,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:23:49,
+DT,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:24:00,
+DT,de_ratio_helical,32e6a6,done,2026-06-03T22:24:09,
+DT,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:24:21,
+DT,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:24:36,
+DT,significant_single_t_p,b431c5,done,2026-06-03T22:24:47,
+DT,significant_single_mw_p,b9e444,done,2026-06-03T22:24:57,
+DT,select freq >=0.3,348fb6,done,2026-06-03T22:25:06,
+DT,select freq >=0.4,b5d419,done,2026-06-03T22:25:16,
+DT,select freq >=0.5,e92c19,done,2026-06-03T22:25:26,
+KNN,de_ratio_only,858462,done,2026-06-03T22:25:36,
+KNN,spatial_only,8ab7dd,done,2026-06-03T22:25:46,
+KNN,neg_dist_only,85b63d,done,2026-06-03T22:25:56,
+KNN,helical_only,476f82,done,2026-06-03T22:26:06,
+KNN,rdpfp_hist,c2392c,done,2026-06-03T22:26:18,
+KNN,rdpfp_gaussian,1751dc,done,2026-06-03T22:26:30,
+KNN,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:26:41,
+KNN,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:26:52,
+KNN,de_ratio_helical,32e6a6,done,2026-06-03T22:27:02,
+KNN,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:27:13,
+KNN,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:27:28,
+KNN,significant_single_t_p,b431c5,done,2026-06-03T22:27:38,
+KNN,significant_single_mw_p,b9e444,done,2026-06-03T22:27:48,
+KNN,select freq >=0.3,348fb6,done,2026-06-03T22:27:58,
+KNN,select freq >=0.4,b5d419,done,2026-06-03T22:28:07,
+KNN,select freq >=0.5,e92c19,done,2026-06-03T22:28:17,
+XGB,de_ratio_only,858462,done,2026-06-03T22:28:31,
+XGB,spatial_only,8ab7dd,done,2026-06-03T22:28:46,
+XGB,neg_dist_only,85b63d,done,2026-06-03T22:29:00,
+XGB,helical_only,476f82,done,2026-06-03T22:29:13,
+XGB,rdpfp_hist,c2392c,done,2026-06-03T22:29:31,
+XGB,rdpfp_gaussian,1751dc,done,2026-06-03T22:29:49,
+XGB,rdpfp_polar_hist,b1c8be,done,2026-06-03T22:30:04,
+XGB,rdpfp_polar_gaussian,6b58dc,done,2026-06-03T22:30:20,
+XGB,de_ratio_helical,32e6a6,done,2026-06-03T22:30:33,
+XGB,de_ratio_helical_rdpfp_hist,6c4675,done,2026-06-03T22:30:51,
+XGB,de_ratio_helical_rdpfp_all,6dc737,done,2026-06-03T22:31:17,
+XGB,significant_single_t_p,b431c5,done,2026-06-03T22:31:31,
+XGB,significant_single_mw_p,b9e444,done,2026-06-03T22:31:45,
+XGB,select freq >=0.3,348fb6,done,2026-06-03T22:31:59,
+XGB,select freq >=0.4,b5d419,done,2026-06-03T22:32:14,
+XGB,select freq >=0.5,e92c19,done,2026-06-03T22:32:27,
+LR,de_ratio_only,858462,skipped,2026-06-03T22:58:12,exists_in_log
+LR,spatial_only,8ab7dd,skipped,2026-06-03T22:58:12,exists_in_log
+LR,neg_dist_only,85b63d,skipped,2026-06-03T22:58:12,exists_in_log
+LR,helical_only,476f82,skipped,2026-06-03T22:58:12,exists_in_log
+LR,rdpfp_hist,c2392c,skipped,2026-06-03T22:58:12,exists_in_log
+LR,rdpfp_gaussian,1751dc,skipped,2026-06-03T22:58:12,exists_in_log
+LR,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T22:58:12,exists_in_log
+LR,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T22:58:12,exists_in_log
+LR,rdpfp_plus_volume,1a6551,done,2026-06-03T22:58:56,
+LR,de_ratio_spatial,12a63d,done,2026-06-03T22:59:07,
+LR,de_ratio_neg_dist,72a22f,done,2026-06-03T22:59:17,
+LR,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T22:59:29,
+LR,de_ratio_helical,32e6a6,skipped,2026-06-03T22:59:29,exists_in_log
+LR,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T22:59:29,exists_in_log
+LR,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T22:59:29,exists_in_log
+LR,significant_single_t_p,b431c5,skipped,2026-06-03T22:59:29,exists_in_log
+LR,significant_single_mw_p,b9e444,skipped,2026-06-03T22:59:29,exists_in_log
+LR,select freq >=0.3,348fb6,skipped,2026-06-03T22:59:29,exists_in_log
+LR,select freq >=0.4,b5d419,skipped,2026-06-03T22:59:29,exists_in_log
+LR,select freq >=0.5,e92c19,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,de_ratio_only,858462,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,spatial_only,8ab7dd,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,neg_dist_only,85b63d,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,helical_only,476f82,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,rdpfp_hist,c2392c,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,rdpfp_gaussian,1751dc,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T22:59:29,exists_in_log
+SVM,rdpfp_plus_volume,1a6551,done,2026-06-03T22:59:41,
+SVM,de_ratio_spatial,12a63d,done,2026-06-03T22:59:51,
+SVM,de_ratio_neg_dist,72a22f,done,2026-06-03T23:00:01,
+SVM,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T23:00:11,
+SVM,de_ratio_helical,32e6a6,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,significant_single_t_p,b431c5,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,significant_single_mw_p,b9e444,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,select freq >=0.3,348fb6,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,select freq >=0.4,b5d419,skipped,2026-06-03T23:00:11,exists_in_log
+SVM,select freq >=0.5,e92c19,skipped,2026-06-03T23:00:11,exists_in_log
+RF,de_ratio_only,858462,skipped,2026-06-03T23:00:11,exists_in_log
+RF,spatial_only,8ab7dd,skipped,2026-06-03T23:00:11,exists_in_log
+RF,neg_dist_only,85b63d,skipped,2026-06-03T23:00:11,exists_in_log
+RF,helical_only,476f82,skipped,2026-06-03T23:00:11,exists_in_log
+RF,rdpfp_hist,c2392c,skipped,2026-06-03T23:00:11,exists_in_log
+RF,rdpfp_gaussian,1751dc,skipped,2026-06-03T23:00:11,exists_in_log
+RF,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T23:00:11,exists_in_log
+RF,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T23:00:11,exists_in_log
+RF,rdpfp_plus_volume,1a6551,done,2026-06-03T23:00:33,
+RF,de_ratio_spatial,12a63d,done,2026-06-03T23:00:52,
+RF,de_ratio_neg_dist,72a22f,done,2026-06-03T23:01:11,
+RF,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T23:01:31,
+RF,de_ratio_helical,32e6a6,skipped,2026-06-03T23:01:31,exists_in_log
+RF,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T23:01:31,exists_in_log
+RF,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T23:01:31,exists_in_log
+RF,significant_single_t_p,b431c5,skipped,2026-06-03T23:01:31,exists_in_log
+RF,significant_single_mw_p,b9e444,skipped,2026-06-03T23:01:31,exists_in_log
+RF,select freq >=0.3,348fb6,skipped,2026-06-03T23:01:31,exists_in_log
+RF,select freq >=0.4,b5d419,skipped,2026-06-03T23:01:31,exists_in_log
+RF,select freq >=0.5,e92c19,skipped,2026-06-03T23:01:31,exists_in_log
+DT,de_ratio_only,858462,skipped,2026-06-03T23:01:31,exists_in_log
+DT,spatial_only,8ab7dd,skipped,2026-06-03T23:01:31,exists_in_log
+DT,neg_dist_only,85b63d,skipped,2026-06-03T23:01:31,exists_in_log
+DT,helical_only,476f82,skipped,2026-06-03T23:01:31,exists_in_log
+DT,rdpfp_hist,c2392c,skipped,2026-06-03T23:01:31,exists_in_log
+DT,rdpfp_gaussian,1751dc,skipped,2026-06-03T23:01:31,exists_in_log
+DT,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T23:01:31,exists_in_log
+DT,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T23:01:31,exists_in_log
+DT,rdpfp_plus_volume,1a6551,done,2026-06-03T23:01:43,
+DT,de_ratio_spatial,12a63d,done,2026-06-03T23:01:53,
+DT,de_ratio_neg_dist,72a22f,done,2026-06-03T23:02:03,
+DT,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T23:02:13,
+DT,de_ratio_helical,32e6a6,skipped,2026-06-03T23:02:13,exists_in_log
+DT,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T23:02:13,exists_in_log
+DT,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T23:02:13,exists_in_log
+DT,significant_single_t_p,b431c5,skipped,2026-06-03T23:02:13,exists_in_log
+DT,significant_single_mw_p,b9e444,skipped,2026-06-03T23:02:13,exists_in_log
+DT,select freq >=0.3,348fb6,skipped,2026-06-03T23:02:13,exists_in_log
+DT,select freq >=0.4,b5d419,skipped,2026-06-03T23:02:13,exists_in_log
+DT,select freq >=0.5,e92c19,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,de_ratio_only,858462,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,spatial_only,8ab7dd,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,neg_dist_only,85b63d,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,helical_only,476f82,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,rdpfp_hist,c2392c,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,rdpfp_gaussian,1751dc,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T23:02:13,exists_in_log
+KNN,rdpfp_plus_volume,1a6551,done,2026-06-03T23:02:25,
+KNN,de_ratio_spatial,12a63d,done,2026-06-03T23:02:35,
+KNN,de_ratio_neg_dist,72a22f,done,2026-06-03T23:02:45,
+KNN,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T23:02:55,
+KNN,de_ratio_helical,32e6a6,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,significant_single_t_p,b431c5,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,significant_single_mw_p,b9e444,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,select freq >=0.3,348fb6,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,select freq >=0.4,b5d419,skipped,2026-06-03T23:02:55,exists_in_log
+KNN,select freq >=0.5,e92c19,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,de_ratio_only,858462,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,spatial_only,8ab7dd,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,neg_dist_only,85b63d,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,helical_only,476f82,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,rdpfp_hist,c2392c,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,rdpfp_gaussian,1751dc,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,rdpfp_polar_hist,b1c8be,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-03T23:02:55,exists_in_log
+XGB,rdpfp_plus_volume,1a6551,done,2026-06-03T23:03:12,
+XGB,de_ratio_spatial,12a63d,done,2026-06-03T23:03:25,
+XGB,de_ratio_neg_dist,72a22f,done,2026-06-03T23:03:38,
+XGB,de_ratio_spatial_neg_dist_helical,c51b9d,done,2026-06-03T23:03:52,
+XGB,de_ratio_helical,32e6a6,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,significant_single_t_p,b431c5,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,significant_single_mw_p,b9e444,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,select freq >=0.3,348fb6,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,select freq >=0.4,b5d419,skipped,2026-06-03T23:03:52,exists_in_log
+XGB,select freq >=0.5,e92c19,skipped,2026-06-03T23:03:52,exists_in_log
+LR,de_ratio_only,858462,skipped,2026-06-09T23:59:37,exists_in_log
+LR,spatial_only,8ab7dd,skipped,2026-06-09T23:59:37,exists_in_log
+LR,neg_dist_only,85b63d,skipped,2026-06-09T23:59:37,exists_in_log
+LR,helical_only,476f82,skipped,2026-06-09T23:59:37,exists_in_log
+LR,rdpfp_hist,c2392c,skipped,2026-06-09T23:59:37,exists_in_log
+LR,rdpfp_gaussian,1751dc,skipped,2026-06-09T23:59:37,exists_in_log
+LR,rdpfp_polar_hist,b1c8be,skipped,2026-06-09T23:59:37,exists_in_log
+LR,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-09T23:59:37,exists_in_log
+LR,rdpfp_all,ab2712,done,2026-06-10T00:02:07,
+LR,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_spatial,12a63d,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_helical,32e6a6,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:02:07,exists_in_log
+LR,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:02:07,exists_in_log
+LR,significant_single_t_p,b431c5,skipped,2026-06-10T00:02:07,exists_in_log
+LR,significant_single_mw_p,b9e444,skipped,2026-06-10T00:02:07,exists_in_log
+LR,select freq >=0.3,348fb6,skipped,2026-06-10T00:02:07,exists_in_log
+LR,select freq >=0.4,b5d419,skipped,2026-06-10T00:02:07,exists_in_log
+LR,select freq >=0.5,e92c19,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,de_ratio_only,858462,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,spatial_only,8ab7dd,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,neg_dist_only,85b63d,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,helical_only,476f82,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,rdpfp_hist,c2392c,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,rdpfp_gaussian,1751dc,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,rdpfp_polar_hist,b1c8be,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-10T00:02:07,exists_in_log
+SVM,rdpfp_all,ab2712,done,2026-06-10T00:02:22,
+SVM,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_spatial,12a63d,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_helical,32e6a6,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,significant_single_t_p,b431c5,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,significant_single_mw_p,b9e444,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,select freq >=0.3,348fb6,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,select freq >=0.4,b5d419,skipped,2026-06-10T00:02:22,exists_in_log
+SVM,select freq >=0.5,e92c19,skipped,2026-06-10T00:02:22,exists_in_log
+RF,de_ratio_only,858462,skipped,2026-06-10T00:02:22,exists_in_log
+RF,spatial_only,8ab7dd,skipped,2026-06-10T00:02:22,exists_in_log
+RF,neg_dist_only,85b63d,skipped,2026-06-10T00:02:22,exists_in_log
+RF,helical_only,476f82,skipped,2026-06-10T00:02:22,exists_in_log
+RF,rdpfp_hist,c2392c,skipped,2026-06-10T00:02:22,exists_in_log
+RF,rdpfp_gaussian,1751dc,skipped,2026-06-10T00:02:22,exists_in_log
+RF,rdpfp_polar_hist,b1c8be,skipped,2026-06-10T00:02:22,exists_in_log
+RF,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-10T00:02:22,exists_in_log
+RF,rdpfp_all,ab2712,done,2026-06-10T00:02:48,
+RF,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_spatial,12a63d,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_helical,32e6a6,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:02:48,exists_in_log
+RF,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:02:48,exists_in_log
+RF,significant_single_t_p,b431c5,skipped,2026-06-10T00:02:48,exists_in_log
+RF,significant_single_mw_p,b9e444,skipped,2026-06-10T00:02:48,exists_in_log
+RF,select freq >=0.3,348fb6,skipped,2026-06-10T00:02:48,exists_in_log
+RF,select freq >=0.4,b5d419,skipped,2026-06-10T00:02:48,exists_in_log
+RF,select freq >=0.5,e92c19,skipped,2026-06-10T00:02:48,exists_in_log
+DT,de_ratio_only,858462,skipped,2026-06-10T00:02:48,exists_in_log
+DT,spatial_only,8ab7dd,skipped,2026-06-10T00:02:48,exists_in_log
+DT,neg_dist_only,85b63d,skipped,2026-06-10T00:02:48,exists_in_log
+DT,helical_only,476f82,skipped,2026-06-10T00:02:48,exists_in_log
+DT,rdpfp_hist,c2392c,skipped,2026-06-10T00:02:48,exists_in_log
+DT,rdpfp_gaussian,1751dc,skipped,2026-06-10T00:02:48,exists_in_log
+DT,rdpfp_polar_hist,b1c8be,skipped,2026-06-10T00:02:48,exists_in_log
+DT,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-10T00:02:48,exists_in_log
+DT,rdpfp_all,ab2712,done,2026-06-10T00:03:03,
+DT,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_spatial,12a63d,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_helical,32e6a6,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:03:03,exists_in_log
+DT,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:03:03,exists_in_log
+DT,significant_single_t_p,b431c5,skipped,2026-06-10T00:03:03,exists_in_log
+DT,significant_single_mw_p,b9e444,skipped,2026-06-10T00:03:03,exists_in_log
+DT,select freq >=0.3,348fb6,skipped,2026-06-10T00:03:03,exists_in_log
+DT,select freq >=0.4,b5d419,skipped,2026-06-10T00:03:03,exists_in_log
+DT,select freq >=0.5,e92c19,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,de_ratio_only,858462,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,spatial_only,8ab7dd,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,neg_dist_only,85b63d,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,helical_only,476f82,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,rdpfp_hist,c2392c,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,rdpfp_gaussian,1751dc,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,rdpfp_polar_hist,b1c8be,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-10T00:03:03,exists_in_log
+KNN,rdpfp_all,ab2712,done,2026-06-10T00:03:17,
+KNN,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_spatial,12a63d,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_helical,32e6a6,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,significant_single_t_p,b431c5,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,significant_single_mw_p,b9e444,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,select freq >=0.3,348fb6,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,select freq >=0.4,b5d419,skipped,2026-06-10T00:03:17,exists_in_log
+KNN,select freq >=0.5,e92c19,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,de_ratio_only,858462,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,spatial_only,8ab7dd,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,neg_dist_only,85b63d,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,helical_only,476f82,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,rdpfp_hist,c2392c,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,rdpfp_gaussian,1751dc,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,rdpfp_polar_hist,b1c8be,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,rdpfp_polar_gaussian,6b58dc,skipped,2026-06-10T00:03:17,exists_in_log
+XGB,rdpfp_all,ab2712,done,2026-06-10T00:03:39,
+XGB,rdpfp_plus_volume,1a6551,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_spatial,12a63d,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_neg_dist,72a22f,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_spatial_neg_dist_helical,c51b9d,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_helical,32e6a6,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_helical_rdpfp_hist,6c4675,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,de_ratio_helical_rdpfp_all,6dc737,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,significant_single_t_p,b431c5,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,significant_single_mw_p,b9e444,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,select freq >=0.3,348fb6,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,select freq >=0.4,b5d419,skipped,2026-06-10T00:03:39,exists_in_log
+XGB,select freq >=0.5,e92c19,skipped,2026-06-10T00:03:39,exists_in_log

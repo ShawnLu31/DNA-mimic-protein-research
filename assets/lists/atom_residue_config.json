@@ -1,0 +1,27 @@
+{
+  "negative_charged_residues": {
+    "description": "帶負電荷的氨基酸 (天冬氨酸和谷氨酸)",
+    "mode1": ["ASP", "GLU"]
+  },
+  "negative_atom_names": {
+    "description": "負電荷相關的原子名稱",
+    "mode2": ["OE1", "OE2", "OD1", "OD2"],
+    "mode3": ["OE1AGLU", "OE2AGLU", "OD1AASP", "OD2AASP"]
+  },
+  "backbone_atoms": {
+    "description": "蛋白質主鏈原子 (Alpha Carbon)",
+    "mode5": ["CA"]
+  },
+  "excluded_residues": {
+    "description": "排除的氨基酸 (非骨架原子的其他殘基)",
+    "mode6": [
+      "BVAL", "BILE", "BARG", "BSER", "CSER", "BPRO", "AASP", "BASP", "BCYS", 
+      "BLEU", "BTRP", "AGLU", "BGLU", "CGLU", "BTYR", "BLYS", "CLYS", "BPHE", 
+      "BGLN", "BMET", "BILE", "CILE", "BTHR", "BASN", "BGLY", "BHIS", "CHIS", "BALA"
+    ]
+  },
+  "pdb_atom_types": {
+    "description": "PDB文件中的原子類型紀錄",
+    "mode7": ["ATOM", "HETATM"] 
+  }
+}

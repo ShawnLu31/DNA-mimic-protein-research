@@ -1,0 +1,1270 @@
+HEADER    SIGNALING PROTEIN                       27-AUG-09   3ISU              
+TITLE     CRYSTAL STRUCTURE OF THE RGC DOMAIN OF IQGAP3                         
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: RAS GTPASE-ACTIVATING-LIKE PROTEIN IQGAP3;                 
+COMPND   3 CHAIN: A;                                                            
+COMPND   4 FRAGMENT: RESIDUES 1529-1631;                                        
+COMPND   5 ENGINEERED: YES                                                      
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 ORGANISM_SCIENTIFIC: HOMO SAPIENS;                                   
+SOURCE   3 ORGANISM_COMMON: HUMAN;                                              
+SOURCE   4 ORGANISM_TAXID: 9606;                                                
+SOURCE   5 GENE: IQGAP3;                                                        
+SOURCE   6 EXPRESSION_SYSTEM: ESCHERICHIA COLI;                                 
+SOURCE   7 EXPRESSION_SYSTEM_TAXID: 562;                                        
+SOURCE   8 EXPRESSION_SYSTEM_STRAIN: BL21-V2R-PRARE2;                           
+SOURCE   9 EXPRESSION_SYSTEM_VECTOR_TYPE: PLASMID;                              
+SOURCE  10 EXPRESSION_SYSTEM_PLASMID: PET28-MHL                                 
+KEYWDS    STRUCTURAL GENOMICS, STRUCTURAL GENOMICS CONSORTIUM (SGC), RGC        
+KEYWDS   2 DOMAIN, CALMODULIN-BINDING, PHOSPHOPROTEIN, POLYMORPHISM, SIGNALING  
+KEYWDS   3 PROTEIN                                                              
+EXPDTA    X-RAY DIFFRACTION                                                     
+AUTHOR    L.NEDYALKOVA,W.TEMPEL,Y.TONG,L.CROMBET,C.H.ARROWSMITH,A.M.EDWARDS,    
+AUTHOR   2 C.BOUNTRA,J.WEIGELT,A.BOCHKAREV,H.PARK,STRUCTURAL GENOMICS           
+AUTHOR   3 CONSORTIUM (SGC)                                                     
+REVDAT   3   06-SEP-23 3ISU    1       SEQADV                                   
+REVDAT   2   01-NOV-17 3ISU    1       REMARK                                   
+REVDAT   1   22-SEP-09 3ISU    0                                                
+JRNL        AUTH   L.NEDYALKOVA,W.TEMPEL,Y.TONG,L.CROMBET,C.H.ARROWSMITH,       
+JRNL        AUTH 2 A.M.EDWARDS,C.BOUNTRA,J.WEIGELT,A.BOCHKAREV,H.PARK           
+JRNL        TITL   CRYSTAL STRUCTURE OF THE RGC DOMAIN OF IQGAP3                
+JRNL        REF    TO BE PUBLISHED                                              
+JRNL        REFN                                                                
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    1.88 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : REFMAC 5.5.0102                                      
+REMARK   3   AUTHORS     : MURSHUDOV,SKUBAK,LEBEDEV,PANNU,STEINER,              
+REMARK   3               : NICHOLLS,WINN,LONG,VAGIN                             
+REMARK   3                                                                      
+REMARK   3    REFINEMENT TARGET : MAXIMUM LIKELIHOOD                            
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 1.88                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 40.00                          
+REMARK   3   DATA CUTOFF            (SIGMA(F)) : 0.000                          
+REMARK   3   COMPLETENESS FOR RANGE        (%) : 99.9                           
+REMARK   3   NUMBER OF REFLECTIONS             : 12877                          
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT.                                     
+REMARK   3   CROSS-VALIDATION METHOD          : THROUGHOUT                      
+REMARK   3   FREE R VALUE TEST SET SELECTION  : RANDOM                          
+REMARK   3   R VALUE     (WORKING + TEST SET) : 0.209                           
+REMARK   3   R VALUE            (WORKING SET) : 0.207                           
+REMARK   3   FREE R VALUE                     : 0.244                           
+REMARK   3   FREE R VALUE TEST SET SIZE   (%) : 4.869                           
+REMARK   3   FREE R VALUE TEST SET COUNT      : 627                             
+REMARK   3                                                                      
+REMARK   3  FIT IN THE HIGHEST RESOLUTION BIN.                                  
+REMARK   3   TOTAL NUMBER OF BINS USED           : 20                           
+REMARK   3   BIN RESOLUTION RANGE HIGH       (A) : 1.88                         
+REMARK   3   BIN RESOLUTION RANGE LOW        (A) : 1.93                         
+REMARK   3   REFLECTION IN BIN     (WORKING SET) : 881                          
+REMARK   3   BIN COMPLETENESS (WORKING+TEST) (%) : 100.0                        
+REMARK   3   BIN R VALUE           (WORKING SET) : 0.2370                       
+REMARK   3   BIN FREE R VALUE SET COUNT          : 41                           
+REMARK   3   BIN FREE R VALUE                    : 0.2720                       
+REMARK   3                                                                      
+REMARK   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+REMARK   3   PROTEIN ATOMS            : 813                                     
+REMARK   3   NUCLEIC ACID ATOMS       : 0                                       
+REMARK   3   HETEROGEN ATOMS          : 0                                       
+REMARK   3   SOLVENT ATOMS            : 53                                      
+REMARK   3                                                                      
+REMARK   3  B VALUES.                                                           
+REMARK   3   FROM WILSON PLOT           (A**2) : NULL                           
+REMARK   3   MEAN B VALUE      (OVERALL, A**2) : 24.81                          
+REMARK   3   OVERALL ANISOTROPIC B VALUE.                                       
+REMARK   3    B11 (A**2) : 0.21200                                              
+REMARK   3    B22 (A**2) : 0.21200                                              
+REMARK   3    B33 (A**2) : -0.31800                                             
+REMARK   3    B12 (A**2) : 0.10600                                              
+REMARK   3    B13 (A**2) : 0.00000                                              
+REMARK   3    B23 (A**2) : 0.00000                                              
+REMARK   3                                                                      
+REMARK   3  ESTIMATED OVERALL COORDINATE ERROR.                                 
+REMARK   3   ESU BASED ON R VALUE                            (A): 0.125         
+REMARK   3   ESU BASED ON FREE R VALUE                       (A): 0.125         
+REMARK   3   ESU BASED ON MAXIMUM LIKELIHOOD                 (A): 0.081         
+REMARK   3   ESU FOR B VALUES BASED ON MAXIMUM LIKELIHOOD (A**2): 2.650         
+REMARK   3                                                                      
+REMARK   3 CORRELATION COEFFICIENTS.                                            
+REMARK   3   CORRELATION COEFFICIENT FO-FC      : 0.954                         
+REMARK   3   CORRELATION COEFFICIENT FO-FC FREE : 0.933                         
+REMARK   3                                                                      
+REMARK   3  RMS DEVIATIONS FROM IDEAL VALUES        COUNT    RMS    WEIGHT      
+REMARK   3   BOND LENGTHS REFINED ATOMS        (A):   839 ; 0.017 ; 0.022       
+REMARK   3   BOND LENGTHS OTHERS               (A):   557 ; 0.001 ; 0.020       
+REMARK   3   BOND ANGLES REFINED ATOMS   (DEGREES):  1135 ; 1.612 ; 1.966       
+REMARK   3   BOND ANGLES OTHERS          (DEGREES):  1361 ; 0.881 ; 3.000       
+REMARK   3   TORSION ANGLES, PERIOD 1    (DEGREES):   102 ; 5.932 ; 5.000       
+REMARK   3   TORSION ANGLES, PERIOD 2    (DEGREES):    41 ;37.250 ;24.634       
+REMARK   3   TORSION ANGLES, PERIOD 3    (DEGREES):   143 ;13.620 ;15.000       
+REMARK   3   TORSION ANGLES, PERIOD 4    (DEGREES):     3 ;32.852 ;15.000       
+REMARK   3   CHIRAL-CENTER RESTRAINTS       (A**3):   129 ; 0.093 ; 0.200       
+REMARK   3   GENERAL PLANES REFINED ATOMS      (A):   926 ; 0.008 ; 0.020       
+REMARK   3   GENERAL PLANES OTHERS             (A):   177 ; 0.001 ; 0.020       
+REMARK   3   NON-BONDED CONTACTS REFINED ATOMS (A):  NULL ;  NULL ;  NULL       
+REMARK   3   NON-BONDED CONTACTS OTHERS        (A):  NULL ;  NULL ;  NULL       
+REMARK   3   NON-BONDED TORSION REFINED ATOMS  (A):  NULL ;  NULL ;  NULL       
+REMARK   3   NON-BONDED TORSION OTHERS         (A):  NULL ;  NULL ;  NULL       
+REMARK   3   H-BOND (X...Y) REFINED ATOMS      (A):  NULL ;  NULL ;  NULL       
+REMARK   3   H-BOND (X...Y) OTHERS             (A):  NULL ;  NULL ;  NULL       
+REMARK   3   POTENTIAL METAL-ION REFINED ATOMS (A):  NULL ;  NULL ;  NULL       
+REMARK   3   POTENTIAL METAL-ION OTHERS        (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY VDW REFINED ATOMS        (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY VDW OTHERS               (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY H-BOND REFINED ATOMS     (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY H-BOND OTHERS            (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY METAL-ION REFINED ATOMS  (A):  NULL ;  NULL ;  NULL       
+REMARK   3   SYMMETRY METAL-ION OTHERS         (A):  NULL ;  NULL ;  NULL       
+REMARK   3                                                                      
+REMARK   3  ISOTROPIC THERMAL FACTOR RESTRAINTS.     COUNT   RMS    WEIGHT      
+REMARK   3   MAIN-CHAIN BOND REFINED ATOMS  (A**2):   509 ; 1.181 ; 1.500       
+REMARK   3   MAIN-CHAIN BOND OTHER ATOMS    (A**2):   206 ; 0.307 ; 1.500       
+REMARK   3   MAIN-CHAIN ANGLE REFINED ATOMS (A**2):   814 ; 2.239 ; 2.000       
+REMARK   3   MAIN-CHAIN ANGLE OTHER ATOMS   (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   SIDE-CHAIN BOND REFINED ATOMS  (A**2):   330 ; 3.343 ; 3.000       
+REMARK   3   SIDE-CHAIN BOND OTHER ATOMS    (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   SIDE-CHAIN ANGLE REFINED ATOMS (A**2):   320 ; 5.593 ; 4.500       
+REMARK   3   SIDE-CHAIN ANGLE OTHER ATOMS   (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   LONG RANGE B REFINED ATOMS     (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   LONG RANGE B OTHER ATOMS       (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3                                                                      
+REMARK   3 ANISOTROPIC THERMAL FACTOR RESTRAINTS.    COUNT   RMS   WEIGHT       
+REMARK   3   RIGID-BOND RESTRAINTS          (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   SPHERICITY; FREE ATOMS         (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3   SPHERICITY; BONDED ATOMS       (A**2):  NULL ;  NULL ;  NULL       
+REMARK   3                                                                      
+REMARK   3  NCS RESTRAINTS STATISTICS                                           
+REMARK   3   NUMBER OF DIFFERENT NCS GROUPS : NULL                              
+REMARK   3                                                                      
+REMARK   3  TLS DETAILS                                                         
+REMARK   3   NUMBER OF TLS GROUPS  : NULL                                       
+REMARK   3                                                                      
+REMARK   3  BULK SOLVENT MODELLING.                                             
+REMARK   3   METHOD USED : MASK BULK SOLVENT                                    
+REMARK   3   PARAMETERS FOR MASK CALCULATION                                    
+REMARK   3   VDW PROBE RADIUS   : 1.40                                          
+REMARK   3   ION PROBE RADIUS   : 0.80                                          
+REMARK   3   SHRINKAGE RADIUS   : 0.80                                          
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: HYDROGENS HAVE BEEN ADDED IN THE RIDING   
+REMARK   3  POSITIONS; U VALUES: REFINED INDIVIDUALLY                           
+REMARK   4                                                                      
+REMARK   4 3ISU COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY RCSB ON 14-SEP-09.                  
+REMARK 100 THE DEPOSITION ID IS D_1000054822.                                   
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 05-AUG-09                          
+REMARK 200  TEMPERATURE           (KELVIN) : 100                                
+REMARK 200  PH                             : 6.5                                
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : Y                                  
+REMARK 200  RADIATION SOURCE               : APS                                
+REMARK 200  BEAMLINE                       : 19-ID                              
+REMARK 200  X-RAY GENERATOR MODEL          : NULL                               
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 0.97711                            
+REMARK 200  MONOCHROMATOR                  : NULL                               
+REMARK 200  OPTICS                         : NULL                               
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : CCD                                
+REMARK 200  DETECTOR MANUFACTURER          : ADSC QUANTUM 315                   
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : DENZO, HKL-3000                    
+REMARK 200  DATA SCALING SOFTWARE          : SCALEPACK, HKL-3000                
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 12943                              
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 1.880                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 40.000                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : NULL                               
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 100.0                              
+REMARK 200  DATA REDUNDANCY                : 20.50                              
+REMARK 200  R MERGE                    (I) : 0.08600                            
+REMARK 200  R SYM                      (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 10.3000                            
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 1.88                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 1.91                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : 100.0                              
+REMARK 200  DATA REDUNDANCY IN SHELL       : 18.80                              
+REMARK 200  R MERGE FOR SHELL          (I) : 0.94200                            
+REMARK 200  R SYM FOR SHELL            (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : NULL                               
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: PHASER                                                
+REMARK 200 STARTING MODEL: PDB ENTRY 3IEZ                                       
+REMARK 200                                                                      
+REMARK 200 REMARK: NULL                                                         
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 54.73                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 2.72                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: 25% PEG3350, 0.2M LITHIUM SULFATE, 0.1   
+REMARK 280  BIS-TRIS, PH 6.5, VAPOR DIFFUSION, SITTING DROP, TEMPERATURE 291K   
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: P 32 2 1                         
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -Y,X-Y,Z+2/3                                            
+REMARK 290       3555   -X+Y,-X,Z+1/3                                           
+REMARK 290       4555   Y,X,-Z                                                  
+REMARK 290       5555   X-Y,-Y,-Z+1/3                                           
+REMARK 290       6555   -X,-X+Y,-Z+2/3                                          
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -0.500000 -0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.866025 -0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   2  0.000000  0.000000  1.000000       52.19467            
+REMARK 290   SMTRY1   3 -0.500000  0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   3 -0.866025 -0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   3  0.000000  0.000000  1.000000       26.09733            
+REMARK 290   SMTRY1   4 -0.500000  0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   4  0.866025  0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   4  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290   SMTRY1   5  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   5  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   5  0.000000  0.000000 -1.000000       26.09733            
+REMARK 290   SMTRY1   6 -0.500000 -0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   6 -0.866025  0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   6  0.000000  0.000000 -1.000000       52.19467            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1                                                       
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: MONOMERIC                  
+REMARK 350 SOFTWARE USED: PISA                                                  
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A                                     
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 375                                                                      
+REMARK 375 SPECIAL POSITION                                                     
+REMARK 375 THE FOLLOWING ATOMS ARE FOUND TO BE WITHIN 0.15 ANGSTROMS            
+REMARK 375 OF A SYMMETRY RELATED ATOM AND ARE ASSUMED TO BE ON SPECIAL          
+REMARK 375 POSITIONS.                                                           
+REMARK 375                                                                      
+REMARK 375 ATOM RES CSSEQI                                                      
+REMARK 375      HOH A   4  LIES ON A SPECIAL POSITION.                          
+REMARK 465                                                                      
+REMARK 465 MISSING RESIDUES                                                     
+REMARK 465 THE FOLLOWING RESIDUES WERE NOT LOCATED IN THE                       
+REMARK 465 EXPERIMENT. (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 465 IDENTIFIER; SSSEQ=SEQUENCE NUMBER; I=INSERTION CODE.)                
+REMARK 465                                                                      
+REMARK 465   M RES C SSSEQI                                                     
+REMARK 465     MET A  1511                                                      
+REMARK 465     HIS A  1512                                                      
+REMARK 465     HIS A  1513                                                      
+REMARK 465     HIS A  1514                                                      
+REMARK 465     HIS A  1515                                                      
+REMARK 465     HIS A  1516                                                      
+REMARK 465     HIS A  1517                                                      
+REMARK 465     SER A  1518                                                      
+REMARK 465     SER A  1519                                                      
+REMARK 465     GLY A  1520                                                      
+REMARK 465     ARG A  1521                                                      
+REMARK 465     GLU A  1522                                                      
+REMARK 465     ASN A  1523                                                      
+REMARK 465     LEU A  1524                                                      
+REMARK 465     GLY A  1528                                                      
+REMARK 465     GLY A  1529                                                      
+REMARK 465     LYS A  1530                                                      
+REMARK 465     LYS A  1531                                                      
+REMARK 465     LYS A  1631                                                      
+REMARK 470                                                                      
+REMARK 470 MISSING ATOM                                                         
+REMARK 470 THE FOLLOWING RESIDUES HAVE MISSING ATOMS (M=MODEL NUMBER;           
+REMARK 470 RES=RESIDUE NAME; C=CHAIN IDENTIFIER; SSEQ=SEQUENCE NUMBER;          
+REMARK 470 I=INSERTION CODE):                                                   
+REMARK 470   M RES CSSEQI  ATOMS                                                
+REMARK 470     GLN A1527    CG   CD   OE1  NE2                                  
+REMARK 470     GLN A1532    CG   CD   OE1  NE2                                  
+REMARK 470     LYS A1580    CD   CE   NZ                                        
+REMARK 470     LYS A1608    CE   NZ                                             
+REMARK 470     ASN A1611    CG   OD1  ND2                                       
+REMARK 470     LYS A1626    CE   NZ                                             
+REMARK 470     ARG A1630    CG   CD   NE   CZ   NH1  NH2                        
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: TORSION ANGLES                                             
+REMARK 500                                                                      
+REMARK 500 TORSION ANGLES OUTSIDE THE EXPECTED RAMACHANDRAN REGIONS:            
+REMARK 500 (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;               
+REMARK 500 SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                             
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT:(10X,I3,1X,A3,1X,A1,I4,A1,4X,F7.2,3X,F7.2)                    
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES: GJ KLEYWEGT AND TA JONES (1996). PHI/PSI-           
+REMARK 500 CHOLOGY: RAMACHANDRAN REVISITED. STRUCTURE 4, 1395 - 1400            
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI        PSI       PHI                                   
+REMARK 500    ASN A1611      -42.53     68.36                                   
+REMARK 500    PHE A1628      -51.57   -124.51                                   
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+DBREF  3ISU A 1529  1631  UNP    Q86VI3   IQGA3_HUMAN   1529   1631             
+SEQADV 3ISU MET A 1511  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1512  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1513  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1514  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1515  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1516  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU HIS A 1517  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU SER A 1518  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU SER A 1519  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU GLY A 1520  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU ARG A 1521  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU GLU A 1522  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU ASN A 1523  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU LEU A 1524  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU TYR A 1525  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU PHE A 1526  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU GLN A 1527  UNP  Q86VI3              EXPRESSION TAG                 
+SEQADV 3ISU GLY A 1528  UNP  Q86VI3              EXPRESSION TAG                 
+SEQRES   1 A  121  MET HIS HIS HIS HIS HIS HIS SER SER GLY ARG GLU ASN          
+SEQRES   2 A  121  LEU TYR PHE GLN GLY GLY LYS LYS GLN PRO SER LEU HIS          
+SEQRES   3 A  121  TYR THR ALA ALA GLN LEU LEU GLU LYS GLY VAL LEU VAL          
+SEQRES   4 A  121  GLU ILE GLU ASP LEU PRO ALA SER HIS PHE ARG ASN VAL          
+SEQRES   5 A  121  ILE PHE ASP ILE THR PRO GLY ASP GLU ALA GLY LYS PHE          
+SEQRES   6 A  121  GLU VAL ASN ALA LYS PHE LEU GLY VAL ASP MET GLU ARG          
+SEQRES   7 A  121  PHE GLN LEU HIS TYR GLN ASP LEU LEU GLN LEU GLN TYR          
+SEQRES   8 A  121  GLU GLY VAL ALA VAL MET LYS LEU PHE ASN LYS ALA LYS          
+SEQRES   9 A  121  VAL ASN VAL ASN LEU LEU ILE PHE LEU LEU ASN LYS LYS          
+SEQRES  10 A  121  PHE LEU ARG LYS                                              
+FORMUL   2  HOH   *53(H2 O)                                                     
+HELIX    1   1 ALA A 1539  LYS A 1545  1                                   7    
+HELIX    2   2 PRO A 1555  ARG A 1560  5                                   6    
+HELIX    3   3 TYR A 1593  GLU A 1602  1                                  10    
+HELIX    4   4 VAL A 1617  PHE A 1628  1                                  12    
+SHEET    1   A 4 LEU A1535  THR A1538  0                                        
+SHEET    2   A 4 VAL A1562  PRO A1568 -1  O  PHE A1564   N  TYR A1537           
+SHEET    3   A 4 LYS A1574  PHE A1581 -1  O  GLU A1576   N  THR A1567           
+SHEET    4   A 4 VAL A1584  ASP A1585 -1  O  VAL A1584   N  PHE A1581           
+SHEET    1   B 4 LEU A1535  THR A1538  0                                        
+SHEET    2   B 4 VAL A1562  PRO A1568 -1  O  PHE A1564   N  TYR A1537           
+SHEET    3   B 4 LYS A1574  PHE A1581 -1  O  GLU A1576   N  THR A1567           
+SHEET    4   B 4 PHE A1589  HIS A1592 -1  O  LEU A1591   N  PHE A1575           
+SHEET    1   C 3 LEU A1548  ILE A1551  0                                        
+SHEET    2   C 3 ALA A1613  ASN A1616 -1  O  LYS A1614   N  VAL A1549           
+SHEET    3   C 3 VAL A1606  LEU A1609 -1  N  LEU A1609   O  ALA A1613           
+CRYST1   58.120   58.120   78.292  90.00  90.00 120.00 P 32 2 1      6          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      0.017206  0.009934  0.000000        0.00000                         
+SCALE2      0.000000  0.019868  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  0.012773        0.00000                         
+ATOM      1  N   TYR A1525      24.438  -7.478 -16.271  1.00 54.37           N  
+ATOM      2  CA  TYR A1525      24.688  -8.427 -17.408  1.00 54.12           C  
+ATOM      3  C   TYR A1525      24.166  -9.837 -17.038  1.00 54.22           C  
+ATOM      4  O   TYR A1525      23.451 -10.458 -17.830  1.00 54.13           O  
+ATOM      5  CB  TYR A1525      26.182  -8.424 -17.749  1.00 53.70           C  
+ATOM      6  CG  TYR A1525      26.670  -9.493 -18.715  1.00 52.76           C  
+ATOM      7  CD1 TYR A1525      26.520  -9.352 -20.100  1.00 50.72           C  
+ATOM      8  CD2 TYR A1525      27.325 -10.632 -18.231  1.00 50.06           C  
+ATOM      9  CE1 TYR A1525      27.008 -10.338 -20.983  1.00 51.61           C  
+ATOM     10  CE2 TYR A1525      27.794 -11.619 -19.082  1.00 50.76           C  
+ATOM     11  CZ  TYR A1525      27.636 -11.476 -20.463  1.00 50.44           C  
+ATOM     12  OH  TYR A1525      28.110 -12.484 -21.277  1.00 48.42           O  
+ATOM     13  N   PHE A1526      24.519 -10.314 -15.839  1.00 54.22           N  
+ATOM     14  CA  PHE A1526      23.965 -11.569 -15.291  1.00 54.52           C  
+ATOM     15  C   PHE A1526      22.514 -11.371 -14.812  1.00 55.05           C  
+ATOM     16  O   PHE A1526      22.195 -10.311 -14.267  1.00 54.89           O  
+ATOM     17  CB  PHE A1526      24.825 -12.089 -14.135  1.00 54.01           C  
+ATOM     18  CG  PHE A1526      26.263 -12.332 -14.518  1.00 54.98           C  
+ATOM     19  CD1 PHE A1526      26.600 -13.357 -15.406  1.00 53.18           C  
+ATOM     20  CD2 PHE A1526      27.279 -11.520 -14.016  1.00 54.91           C  
+ATOM     21  CE1 PHE A1526      27.915 -13.568 -15.771  1.00 53.89           C  
+ATOM     22  CE2 PHE A1526      28.606 -11.742 -14.384  1.00 53.77           C  
+ATOM     23  CZ  PHE A1526      28.913 -12.761 -15.251  1.00 52.54           C  
+ATOM     24  N   GLN A1527      21.664 -12.392 -15.023  1.00 55.50           N  
+ATOM     25  CA  GLN A1527      20.231 -12.360 -14.657  1.00 56.22           C  
+ATOM     26  C   GLN A1527      19.806 -13.663 -13.979  1.00 56.61           C  
+ATOM     27  O   GLN A1527      18.765 -13.720 -13.303  1.00 57.69           O  
+ATOM     28  CB  GLN A1527      19.364 -12.133 -15.903  1.00 56.59           C  
+ATOM     29  N   GLN A1532      18.706  -8.324  -4.225  1.00 56.76           N  
+ATOM     30  CA  GLN A1532      19.724  -7.331  -4.581  1.00 56.43           C  
+ATOM     31  C   GLN A1532      19.336  -5.935  -4.033  1.00 55.85           C  
+ATOM     32  O   GLN A1532      19.069  -5.012  -4.811  1.00 55.85           O  
+ATOM     33  CB  GLN A1532      19.888  -7.290  -6.108  1.00 56.40           C  
+ATOM     34  N   PRO A1533      19.356  -5.766  -2.696  1.00 54.67           N  
+ATOM     35  CA  PRO A1533      18.591  -4.705  -2.047  1.00 53.73           C  
+ATOM     36  C   PRO A1533      19.165  -3.302  -2.305  1.00 51.99           C  
+ATOM     37  O   PRO A1533      20.387  -3.121  -2.306  1.00 51.60           O  
+ATOM     38  CB  PRO A1533      18.706  -5.061  -0.563  1.00 53.89           C  
+ATOM     39  CG  PRO A1533      20.047  -5.741  -0.442  1.00 54.96           C  
+ATOM     40  CD  PRO A1533      20.461  -6.221  -1.831  1.00 55.11           C  
+ATOM     41  N   SER A1534      18.278  -2.335  -2.525  1.00 50.25           N  
+ATOM     42  CA  SER A1534      18.686  -0.949  -2.751  1.00 48.83           C  
+ATOM     43  C   SER A1534      17.648   0.067  -2.266  1.00 46.81           C  
+ATOM     44  O   SER A1534      16.529  -0.277  -1.872  1.00 47.02           O  
+ATOM     45  CB  SER A1534      19.010  -0.707  -4.227  1.00 49.02           C  
+ATOM     46  OG  SER A1534      17.828  -0.592  -4.995  1.00 50.75           O  
+ATOM     47  N   LEU A1535      18.078   1.326  -2.256  1.00 42.95           N  
+ATOM     48  CA  LEU A1535      17.231   2.450  -1.963  1.00 40.15           C  
+ATOM     49  C   LEU A1535      17.442   3.446  -3.101  1.00 37.21           C  
+ATOM     50  O   LEU A1535      18.571   3.750  -3.454  1.00 33.72           O  
+ATOM     51  CB  LEU A1535      17.625   3.102  -0.657  1.00 40.41           C  
+ATOM     52  CG  LEU A1535      17.425   2.275   0.616  1.00 44.01           C  
+ATOM     53  CD1 LEU A1535      17.830   3.142   1.828  1.00 46.06           C  
+ATOM     54  CD2 LEU A1535      15.968   1.760   0.693  1.00 47.46           C  
+ATOM     55  N   HIS A1536      16.336   3.880  -3.673  1.00 34.00           N  
+ATOM     56  CA  HIS A1536      16.307   4.870  -4.716  1.00 32.82           C  
+ATOM     57  C   HIS A1536      15.356   5.970  -4.251  1.00 29.76           C  
+ATOM     58  O   HIS A1536      14.144   5.737  -4.104  1.00 28.72           O  
+ATOM     59  CB  HIS A1536      15.833   4.180  -6.000  1.00 33.79           C  
+ATOM     60  CG  HIS A1536      15.628   5.094  -7.163  1.00 37.55           C  
+ATOM     61  ND1 HIS A1536      16.604   5.328  -8.108  1.00 40.78           N  
+ATOM     62  CD2 HIS A1536      14.535   5.786  -7.575  1.00 43.54           C  
+ATOM     63  CE1 HIS A1536      16.133   6.141  -9.037  1.00 43.65           C  
+ATOM     64  NE2 HIS A1536      14.883   6.446  -8.731  1.00 44.27           N  
+ATOM     65  N   TYR A1537      15.879   7.170  -3.976  1.00 26.30           N  
+ATOM     66  CA  TYR A1537      15.048   8.273  -3.479  1.00 24.32           C  
+ATOM     67  C   TYR A1537      15.458   9.576  -4.115  1.00 24.67           C  
+ATOM     68  O   TYR A1537      16.653   9.833  -4.284  1.00 25.49           O  
+ATOM     69  CB  TYR A1537      15.191   8.458  -1.960  1.00 26.03           C  
+ATOM     70  CG  TYR A1537      14.524   7.360  -1.141  1.00 27.14           C  
+ATOM     71  CD1 TYR A1537      13.146   7.222  -1.172  1.00 32.65           C  
+ATOM     72  CD2 TYR A1537      15.256   6.472  -0.371  1.00 34.23           C  
+ATOM     73  CE1 TYR A1537      12.483   6.215  -0.439  1.00 37.65           C  
+ATOM     74  CE2 TYR A1537      14.592   5.451   0.397  1.00 34.73           C  
+ATOM     75  CZ  TYR A1537      13.210   5.350   0.360  1.00 38.58           C  
+ATOM     76  OH  TYR A1537      12.507   4.360   1.084  1.00 42.41           O  
+ATOM     77  N   THR A1538      14.488  10.439  -4.377  1.00 23.20           N  
+ATOM     78  CA  THR A1538      14.828  11.793  -4.793  1.00 22.35           C  
+ATOM     79  C   THR A1538      15.177  12.591  -3.544  1.00 21.42           C  
+ATOM     80  O   THR A1538      14.816  12.218  -2.428  1.00 21.08           O  
+ATOM     81  CB  THR A1538      13.658  12.483  -5.533  1.00 20.92           C  
+ATOM     82  OG1 THR A1538      12.607  12.780  -4.600  1.00 20.58           O  
+ATOM     83  CG2 THR A1538      13.128  11.604  -6.711  1.00 24.19           C  
+ATOM     84  N   ALA A1539      15.849  13.725  -3.739  1.00 21.21           N  
+ATOM     85  CA  ALA A1539      16.068  14.675  -2.682  1.00 20.30           C  
+ATOM     86  C   ALA A1539      14.774  15.097  -2.019  1.00 20.79           C  
+ATOM     87  O   ALA A1539      14.718  15.332  -0.836  1.00 19.03           O  
+ATOM     88  CB  ALA A1539      16.842  15.930  -3.243  1.00 20.42           C  
+ATOM     89  N   ALA A1540      13.690  15.209  -2.794  1.00 20.69           N  
+ATOM     90  CA  ALA A1540      12.447  15.641  -2.244  1.00 20.70           C  
+ATOM     91  C   ALA A1540      11.898  14.570  -1.311  1.00 20.27           C  
+ATOM     92  O   ALA A1540      11.308  14.890  -0.279  1.00 21.76           O  
+ATOM     93  CB  ALA A1540      11.445  15.967  -3.367  1.00 21.52           C  
+ATOM     94  N   GLN A1541      12.044  13.314  -1.691  1.00 20.57           N  
+ATOM     95  CA  GLN A1541      11.611  12.213  -0.812  1.00 20.97           C  
+ATOM     96  C   GLN A1541      12.439  12.177   0.462  1.00 20.15           C  
+ATOM     97  O   GLN A1541      11.909  12.009   1.560  1.00 21.17           O  
+ATOM     98  CB  GLN A1541      11.703  10.888  -1.543  1.00 21.61           C  
+ATOM     99  CG  GLN A1541      10.660  10.739  -2.653  1.00 23.71           C  
+ATOM    100  CD  GLN A1541      10.883   9.502  -3.455  1.00 27.60           C  
+ATOM    101  OE1 GLN A1541      11.958   9.259  -3.979  1.00 22.81           O  
+ATOM    102  NE2 GLN A1541       9.839   8.652  -3.527  1.00 35.36           N  
+ATOM    103  N   LEU A1542      13.738  12.369   0.330  1.00 20.26           N  
+ATOM    104  CA  LEU A1542      14.602  12.414   1.530  1.00 21.15           C  
+ATOM    105  C   LEU A1542      14.307  13.615   2.451  1.00 21.67           C  
+ATOM    106  O   LEU A1542      14.355  13.530   3.687  1.00 20.57           O  
+ATOM    107  CB  LEU A1542      16.043  12.391   1.096  1.00 19.83           C  
+ATOM    108  CG  LEU A1542      16.546  11.121   0.443  1.00 23.64           C  
+ATOM    109  CD1 LEU A1542      18.038  11.312   0.317  1.00 21.89           C  
+ATOM    110  CD2 LEU A1542      16.223   9.900   1.253  1.00 23.29           C  
+ATOM    111  N   LEU A1543      13.901  14.727   1.858  1.00 21.46           N  
+ATOM    112  CA  LEU A1543      13.453  15.878   2.673  1.00 22.71           C  
+ATOM    113  C   LEU A1543      12.227  15.555   3.459  1.00 22.57           C  
+ATOM    114  O   LEU A1543      12.122  15.835   4.645  1.00 21.41           O  
+ATOM    115  CB  LEU A1543      13.203  17.109   1.771  1.00 21.83           C  
+ATOM    116  CG  LEU A1543      12.790  18.374   2.509  1.00 24.11           C  
+ATOM    117  CD1 LEU A1543      14.056  18.950   3.236  1.00 24.74           C  
+ATOM    118  CD2 LEU A1543      12.168  19.427   1.566  1.00 25.37           C  
+ATOM    119  N   GLU A1544      11.270  14.922   2.788  1.00 23.85           N  
+ATOM    120  CA  GLU A1544      10.026  14.608   3.403  1.00 24.75           C  
+ATOM    121  C   GLU A1544      10.252  13.655   4.558  1.00 24.94           C  
+ATOM    122  O   GLU A1544       9.529  13.706   5.550  1.00 23.82           O  
+ATOM    123  CB  GLU A1544       9.065  14.038   2.353  1.00 26.26           C  
+ATOM    124  CG  GLU A1544       7.624  13.979   2.771  1.00 29.14           C  
+ATOM    125  CD  GLU A1544       7.323  12.749   3.603  1.00 32.86           C  
+ATOM    126  OE1 GLU A1544       8.021  11.729   3.396  1.00 34.07           O  
+ATOM    127  OE2 GLU A1544       6.436  12.836   4.480  1.00 35.07           O  
+ATOM    128  N   LYS A1545      11.269  12.801   4.436  1.00 23.75           N  
+ATOM    129  CA  LYS A1545      11.596  11.840   5.488  1.00 25.19           C  
+ATOM    130  C   LYS A1545      12.441  12.460   6.611  1.00 24.62           C  
+ATOM    131  O   LYS A1545      12.623  11.862   7.663  1.00 26.12           O  
+ATOM    132  CB  LYS A1545      12.320  10.632   4.872  1.00 25.91           C  
+ATOM    133  CG  LYS A1545      11.403   9.773   3.993  1.00 29.94           C  
+ATOM    134  CD  LYS A1545      12.198   8.696   3.249  1.00 35.53           C  
+ATOM    135  CE  LYS A1545      11.287   7.963   2.257  1.00 38.74           C  
+ATOM    136  NZ  LYS A1545      10.210   7.181   2.911  1.00 41.53           N  
+ATOM    137  N   GLY A1546      12.952  13.657   6.405  1.00 23.76           N  
+ATOM    138  CA  GLY A1546      13.781  14.297   7.407  1.00 23.74           C  
+ATOM    139  C   GLY A1546      15.242  13.901   7.313  1.00 22.39           C  
+ATOM    140  O   GLY A1546      16.055  14.419   8.077  1.00 22.74           O  
+ATOM    141  N   VAL A1547      15.572  13.052   6.342  1.00 21.27           N  
+ATOM    142  CA  VAL A1547      16.955  12.651   6.054  1.00 21.88           C  
+ATOM    143  C   VAL A1547      17.752  13.760   5.407  1.00 22.36           C  
+ATOM    144  O   VAL A1547      18.890  13.994   5.787  1.00 22.20           O  
+ATOM    145  CB  VAL A1547      17.006  11.351   5.175  1.00 22.47           C  
+ATOM    146  CG1 VAL A1547      18.440  10.985   4.784  1.00 21.70           C  
+ATOM    147  CG2 VAL A1547      16.338  10.168   5.896  1.00 22.57           C  
+ATOM    148  N   LEU A1548      17.171  14.478   4.437  1.00 21.32           N  
+ATOM    149  CA  LEU A1548      17.850  15.601   3.810  1.00 22.16           C  
+ATOM    150  C   LEU A1548      17.459  16.866   4.522  1.00 23.00           C  
+ATOM    151  O   LEU A1548      16.287  17.030   4.853  1.00 24.64           O  
+ATOM    152  CB  LEU A1548      17.473  15.728   2.333  1.00 23.00           C  
+ATOM    153  CG  LEU A1548      18.206  16.805   1.544  1.00 23.61           C  
+ATOM    154  CD1 LEU A1548      19.704  16.600   1.482  1.00 24.90           C  
+ATOM    155  CD2 LEU A1548      17.629  16.877   0.101  1.00 28.02           C  
+ATOM    156  N   VAL A1549      18.443  17.726   4.787  1.00 22.86           N  
+ATOM    157  CA  VAL A1549      18.241  18.998   5.504  1.00 24.83           C  
+ATOM    158  C   VAL A1549      18.244  20.161   4.531  1.00 25.24           C  
+ATOM    159  O   VAL A1549      17.341  21.036   4.583  1.00 25.46           O  
+ATOM    160  CB  VAL A1549      19.356  19.195   6.575  1.00 25.80           C  
+ATOM    161  CG1 VAL A1549      19.319  20.614   7.159  1.00 28.16           C  
+ATOM    162  CG2 VAL A1549      19.171  18.150   7.656  1.00 28.03           C  
+ATOM    163  N   GLU A1550      19.229  20.167   3.651  1.00 25.60           N  
+ATOM    164  CA  GLU A1550      19.419  21.218   2.652  1.00 27.91           C  
+ATOM    165  C   GLU A1550      20.350  20.789   1.554  1.00 26.82           C  
+ATOM    166  O   GLU A1550      21.173  19.863   1.719  1.00 26.29           O  
+ATOM    167  CB  GLU A1550      19.967  22.516   3.278  1.00 29.89           C  
+ATOM    168  CG  GLU A1550      21.420  22.496   3.620  1.00 35.60           C  
+ATOM    169  CD  GLU A1550      21.979  23.892   4.083  1.00 42.05           C  
+ATOM    170  OE1 GLU A1550      21.238  24.626   4.762  1.00 44.80           O  
+ATOM    171  OE2 GLU A1550      23.158  24.229   3.764  1.00 43.40           O  
+ATOM    172  N   ILE A1551      20.252  21.467   0.409  1.00 25.59           N  
+ATOM    173  CA  ILE A1551      21.264  21.369  -0.614  1.00 26.39           C  
+ATOM    174  C   ILE A1551      21.650  22.808  -0.912  1.00 29.10           C  
+ATOM    175  O   ILE A1551      20.855  23.603  -1.443  1.00 27.92           O  
+ATOM    176  CB  ILE A1551      20.831  20.637  -1.912  1.00 25.73           C  
+ATOM    177  CG1 ILE A1551      20.337  19.198  -1.612  1.00 25.94           C  
+ATOM    178  CG2 ILE A1551      21.986  20.605  -2.857  1.00 26.70           C  
+ATOM    179  CD1 ILE A1551      19.826  18.414  -2.840  1.00 22.99           C  
+ATOM    180  N   GLU A1552      22.860  23.168  -0.516  1.00 31.15           N  
+ATOM    181  CA  GLU A1552      23.297  24.545  -0.658  1.00 33.80           C  
+ATOM    182  C   GLU A1552      23.241  24.974  -2.132  1.00 33.21           C  
+ATOM    183  O   GLU A1552      23.646  24.224  -3.001  1.00 32.75           O  
+ATOM    184  CB  GLU A1552      24.721  24.687  -0.096  1.00 35.32           C  
+ATOM    185  CG  GLU A1552      24.970  26.033   0.474  1.00 39.75           C  
+ATOM    186  CD  GLU A1552      26.453  26.283   0.749  1.00 45.97           C  
+ATOM    187  OE1 GLU A1552      27.297  25.336   0.601  1.00 46.13           O  
+ATOM    188  OE2 GLU A1552      26.749  27.454   1.085  1.00 50.67           O  
+ATOM    189  N   ASP A1553      22.701  26.163  -2.392  1.00 34.30           N  
+ATOM    190  CA  ASP A1553      22.586  26.724  -3.756  1.00 35.36           C  
+ATOM    191  C   ASP A1553      21.659  25.929  -4.682  1.00 35.00           C  
+ATOM    192  O   ASP A1553      21.799  26.021  -5.902  1.00 35.85           O  
+ATOM    193  CB  ASP A1553      23.951  26.829  -4.455  1.00 36.06           C  
+ATOM    194  CG  ASP A1553      24.939  27.694  -3.688  1.00 40.35           C  
+ATOM    195  OD1 ASP A1553      24.523  28.765  -3.207  1.00 44.58           O  
+ATOM    196  OD2 ASP A1553      26.107  27.263  -3.536  1.00 45.74           O  
+ATOM    197  N   LEU A1554      20.750  25.117  -4.130  1.00 32.88           N  
+ATOM    198  CA  LEU A1554      19.763  24.462  -4.984  1.00 31.90           C  
+ATOM    199  C   LEU A1554      18.411  24.769  -4.383  1.00 32.40           C  
+ATOM    200  O   LEU A1554      18.131  24.366  -3.254  1.00 32.31           O  
+ATOM    201  CB  LEU A1554      19.952  22.941  -5.074  1.00 31.38           C  
+ATOM    202  CG  LEU A1554      19.157  22.238  -6.189  1.00 30.71           C  
+ATOM    203  CD1 LEU A1554      19.553  22.681  -7.592  1.00 30.05           C  
+ATOM    204  CD2 LEU A1554      19.312  20.731  -6.072  1.00 29.11           C  
+ATOM    205  N   PRO A1555      17.570  25.476  -5.141  1.00 32.61           N  
+ATOM    206  CA  PRO A1555      16.202  25.698  -4.702  1.00 32.23           C  
+ATOM    207  C   PRO A1555      15.446  24.356  -4.493  1.00 30.46           C  
+ATOM    208  O   PRO A1555      15.646  23.410  -5.223  1.00 29.42           O  
+ATOM    209  CB  PRO A1555      15.593  26.507  -5.862  1.00 32.84           C  
+ATOM    210  CG  PRO A1555      16.849  27.238  -6.496  1.00 34.98           C  
+ATOM    211  CD  PRO A1555      17.848  26.104  -6.449  1.00 32.94           C  
+ATOM    212  N   ALA A1556      14.618  24.321  -3.465  1.00 29.65           N  
+ATOM    213  CA  ALA A1556      13.747  23.196  -3.147  1.00 29.89           C  
+ATOM    214  C   ALA A1556      12.998  22.627  -4.350  1.00 28.79           C  
+ATOM    215  O   ALA A1556      12.814  21.419  -4.469  1.00 26.41           O  
+ATOM    216  CB  ALA A1556      12.733  23.640  -2.035  1.00 29.92           C  
+ATOM    217  N   SER A1557      12.598  23.498  -5.284  1.00 28.51           N  
+ATOM    218  CA  SER A1557      11.818  23.098  -6.443  1.00 28.53           C  
+ATOM    219  C   SER A1557      12.555  22.142  -7.365  1.00 27.96           C  
+ATOM    220  O   SER A1557      11.969  21.453  -8.166  1.00 27.59           O  
+ATOM    221  CB  SER A1557      11.430  24.351  -7.246  1.00 30.37           C  
+ATOM    222  OG  SER A1557      12.613  24.912  -7.825  1.00 31.27           O  
+ATOM    223  N   HIS A1558      13.870  22.071  -7.226  1.00 26.86           N  
+ATOM    224  CA  HIS A1558      14.657  21.168  -8.007  1.00 27.43           C  
+ATOM    225  C   HIS A1558      14.941  19.827  -7.310  1.00 26.05           C  
+ATOM    226  O   HIS A1558      15.595  18.969  -7.885  1.00 26.04           O  
+ATOM    227  CB  HIS A1558      15.984  21.859  -8.334  1.00 29.22           C  
+ATOM    228  CG  HIS A1558      15.827  23.012  -9.277  1.00 34.87           C  
+ATOM    229  ND1 HIS A1558      15.690  22.838 -10.636  1.00 40.05           N  
+ATOM    230  CD2 HIS A1558      15.769  24.351  -9.057  1.00 42.53           C  
+ATOM    231  CE1 HIS A1558      15.547  24.021 -11.219  1.00 42.84           C  
+ATOM    232  NE2 HIS A1558      15.596  24.957 -10.284  1.00 43.39           N  
+ATOM    233  N   PHE A1559      14.476  19.664  -6.092  1.00 27.15           N  
+ATOM    234  CA  PHE A1559      14.821  18.455  -5.297  1.00 26.85           C  
+ATOM    235  C   PHE A1559      14.266  17.184  -5.932  1.00 27.58           C  
+ATOM    236  O   PHE A1559      14.855  16.121  -5.781  1.00 27.36           O  
+ATOM    237  CB  PHE A1559      14.317  18.574  -3.857  1.00 25.92           C  
+ATOM    238  CG  PHE A1559      15.156  19.483  -2.959  1.00 25.47           C  
+ATOM    239  CD1 PHE A1559      16.091  20.377  -3.496  1.00 27.95           C  
+ATOM    240  CD2 PHE A1559      14.946  19.495  -1.608  1.00 27.93           C  
+ATOM    241  CE1 PHE A1559      16.835  21.210  -2.674  1.00 27.32           C  
+ATOM    242  CE2 PHE A1559      15.698  20.321  -0.776  1.00 29.37           C  
+ATOM    243  CZ  PHE A1559      16.645  21.194  -1.356  1.00 28.85           C  
+ATOM    244  N   ARG A1560      13.140  17.288  -6.646  1.00 27.59           N  
+ATOM    245  CA AARG A1560      12.603  16.147  -7.396  0.50 28.10           C  
+ATOM    246  CA BARG A1560      12.600  16.156  -7.396  0.50 28.33           C  
+ATOM    247  C   ARG A1560      13.584  15.642  -8.448  1.00 28.50           C  
+ATOM    248  O   ARG A1560      13.534  14.498  -8.841  1.00 28.77           O  
+ATOM    249  CB AARG A1560      11.248  16.480  -8.059  0.50 28.89           C  
+ATOM    250  CB BARG A1560      11.256  16.532  -8.053  0.50 29.31           C  
+ATOM    251  CG AARG A1560      10.066  16.645  -7.083  0.50 29.68           C  
+ATOM    252  CG BARG A1560      10.162  16.997  -7.066  0.50 31.06           C  
+ATOM    253  CD AARG A1560       8.740  16.972  -7.820  0.50 30.47           C  
+ATOM    254  CD BARG A1560       9.138  17.953  -7.750  0.50 33.90           C  
+ATOM    255  NE AARG A1560       7.977  15.764  -8.019  0.50 34.08           N  
+ATOM    256  NE BARG A1560       8.830  19.178  -6.988  0.50 34.08           N  
+ATOM    257  CZ AARG A1560       7.109  15.557  -9.002  0.50 35.09           C  
+ATOM    258  CZ BARG A1560       8.820  20.399  -7.525  0.50 38.40           C  
+ATOM    259  NH1AARG A1560       6.884  16.496  -9.915  0.50 34.12           N  
+ATOM    260  NH1BARG A1560       8.502  21.475  -6.789  0.50 37.58           N  
+ATOM    261  NH2AARG A1560       6.473  14.398  -9.055  0.50 35.22           N  
+ATOM    262  NH2BARG A1560       9.122  20.550  -8.821  0.50 37.96           N  
+ATOM    263  N   ASN A1561      14.501  16.492  -8.890  1.00 27.73           N  
+ATOM    264  CA  ASN A1561      15.417  16.134  -9.949  1.00 28.93           C  
+ATOM    265  C   ASN A1561      16.819  15.883  -9.421  1.00 28.12           C  
+ATOM    266  O   ASN A1561      17.800  16.004 -10.153  1.00 28.65           O  
+ATOM    267  CB  ASN A1561      15.462  17.276 -10.983  1.00 29.45           C  
+ATOM    268  CG  ASN A1561      14.098  17.553 -11.584  1.00 35.61           C  
+ATOM    269  OD1 ASN A1561      13.563  18.672 -11.467  1.00 43.99           O  
+ATOM    270  ND2 ASN A1561      13.512  16.532 -12.212  1.00 36.75           N  
+ATOM    271  N   VAL A1562      16.920  15.506  -8.150  1.00 25.42           N  
+ATOM    272  CA  VAL A1562      18.193  15.044  -7.610  1.00 24.69           C  
+ATOM    273  C   VAL A1562      17.864  13.638  -7.130  1.00 24.54           C  
+ATOM    274  O   VAL A1562      16.935  13.480  -6.342  1.00 22.99           O  
+ATOM    275  CB  VAL A1562      18.647  15.906  -6.420  1.00 23.00           C  
+ATOM    276  CG1 VAL A1562      19.828  15.280  -5.689  1.00 23.07           C  
+ATOM    277  CG2 VAL A1562      19.003  17.319  -6.877  1.00 25.77           C  
+ATOM    278  N   ILE A1563      18.607  12.646  -7.579  1.00 24.83           N  
+ATOM    279  CA  ILE A1563      18.272  11.259  -7.296  1.00 26.73           C  
+ATOM    280  C   ILE A1563      19.442  10.572  -6.627  1.00 26.81           C  
+ATOM    281  O   ILE A1563      20.601  10.661  -7.114  1.00 25.99           O  
+ATOM    282  CB  ILE A1563      17.874  10.504  -8.597  1.00 28.55           C  
+ATOM    283  CG1 ILE A1563      16.598  11.121  -9.182  1.00 32.76           C  
+ATOM    284  CG2 ILE A1563      17.664   9.008  -8.326  1.00 31.01           C  
+ATOM    285  CD1 ILE A1563      16.870  12.124 -10.306  1.00 39.01           C  
+ATOM    286  N   PHE A1564      19.147   9.924  -5.485  1.00 26.79           N  
+ATOM    287  CA  PHE A1564      20.123   9.114  -4.742  1.00 26.51           C  
+ATOM    288  C   PHE A1564      19.838   7.635  -4.856  1.00 27.31           C  
+ATOM    289  O   PHE A1564      18.672   7.242  -4.759  1.00 28.42           O  
+ATOM    290  CB  PHE A1564      20.057   9.486  -3.271  1.00 27.43           C  
+ATOM    291  CG  PHE A1564      20.446  10.888  -3.008  1.00 26.96           C  
+ATOM    292  CD1 PHE A1564      21.799  11.225  -2.904  1.00 30.61           C  
+ATOM    293  CD2 PHE A1564      19.489  11.871  -2.884  1.00 27.87           C  
+ATOM    294  CE1 PHE A1564      22.177  12.517  -2.656  1.00 27.47           C  
+ATOM    295  CE2 PHE A1564      19.858  13.183  -2.663  1.00 27.70           C  
+ATOM    296  CZ  PHE A1564      21.210  13.506  -2.576  1.00 27.36           C  
+ATOM    297  N   ASP A1565      20.872   6.821  -5.060  1.00 26.95           N  
+ATOM    298  CA  ASP A1565      20.739   5.377  -5.064  1.00 28.46           C  
+ATOM    299  C   ASP A1565      21.773   4.844  -4.099  1.00 27.83           C  
+ATOM    300  O   ASP A1565      22.965   5.117  -4.280  1.00 28.12           O  
+ATOM    301  CB  ASP A1565      21.026   4.775  -6.435  1.00 29.18           C  
+ATOM    302  CG  ASP A1565      19.875   5.007  -7.432  1.00 35.70           C  
+ATOM    303  OD1 ASP A1565      18.804   4.344  -7.296  1.00 38.07           O  
+ATOM    304  OD2 ASP A1565      20.053   5.857  -8.342  1.00 39.71           O  
+ATOM    305  N   ILE A1566      21.319   4.061  -3.127  1.00 26.50           N  
+ATOM    306  CA  ILE A1566      22.177   3.536  -2.073  1.00 26.16           C  
+ATOM    307  C   ILE A1566      22.117   2.015  -2.107  1.00 25.52           C  
+ATOM    308  O   ILE A1566      21.037   1.442  -2.149  1.00 25.38           O  
+ATOM    309  CB  ILE A1566      21.765   4.051  -0.674  1.00 26.73           C  
+ATOM    310  CG1 ILE A1566      21.694   5.569  -0.663  1.00 28.63           C  
+ATOM    311  CG2 ILE A1566      22.782   3.619   0.380  1.00 24.67           C  
+ATOM    312  CD1 ILE A1566      21.730   6.181   0.788  1.00 35.87           C  
+ATOM    313  N   THR A1567      23.277   1.394  -2.157  1.00 26.32           N  
+ATOM    314  CA  THR A1567      23.389  -0.059  -2.203  1.00 27.49           C  
+ATOM    315  C   THR A1567      24.429  -0.504  -1.200  1.00 26.80           C  
+ATOM    316  O   THR A1567      25.323   0.253  -0.862  1.00 25.77           O  
+ATOM    317  CB  THR A1567      23.816  -0.533  -3.620  1.00 27.99           C  
+ATOM    318  OG1 THR A1567      24.956   0.232  -4.017  1.00 29.27           O  
+ATOM    319  CG2 THR A1567      22.701  -0.317  -4.631  1.00 29.00           C  
+ATOM    320  N   PRO A1568      24.338  -1.768  -0.729  1.00 28.87           N  
+ATOM    321  CA  PRO A1568      25.362  -2.267   0.171  1.00 28.58           C  
+ATOM    322  C   PRO A1568      26.686  -2.373  -0.543  1.00 28.92           C  
+ATOM    323  O   PRO A1568      26.730  -2.724  -1.750  1.00 28.94           O  
+ATOM    324  CB  PRO A1568      24.822  -3.675   0.589  1.00 29.49           C  
+ATOM    325  CG  PRO A1568      23.399  -3.668   0.178  1.00 30.78           C  
+ATOM    326  CD  PRO A1568      23.359  -2.823  -1.058  1.00 28.08           C  
+ATOM    327  N   GLY A1569      27.753  -2.034   0.165  1.00 29.04           N  
+ATOM    328  CA  GLY A1569      29.092  -2.025  -0.374  1.00 30.17           C  
+ATOM    329  C   GLY A1569      29.761  -3.367  -0.158  1.00 31.04           C  
+ATOM    330  O   GLY A1569      29.112  -4.346   0.241  1.00 29.88           O  
+ATOM    331  N   ASP A1570      31.081  -3.340  -0.270  1.00 32.17           N  
+ATOM    332  CA  ASP A1570      31.878  -4.543  -0.320  1.00 34.10           C  
+ATOM    333  C   ASP A1570      32.553  -4.870   1.029  1.00 33.44           C  
+ATOM    334  O   ASP A1570      33.505  -5.626   1.087  1.00 33.08           O  
+ATOM    335  CB  ASP A1570      32.890  -4.400  -1.487  1.00 35.64           C  
+ATOM    336  CG  ASP A1570      34.019  -3.439  -1.205  1.00 38.95           C  
+ATOM    337  OD1 ASP A1570      34.031  -2.689  -0.203  1.00 46.67           O  
+ATOM    338  OD2 ASP A1570      34.970  -3.444  -2.026  1.00 49.85           O  
+ATOM    339  N   GLU A1571      32.013  -4.304   2.111  1.00 31.43           N  
+ATOM    340  CA  GLU A1571      32.473  -4.534   3.462  1.00 30.25           C  
+ATOM    341  C   GLU A1571      31.258  -4.365   4.368  1.00 27.83           C  
+ATOM    342  O   GLU A1571      30.291  -3.704   3.994  1.00 24.61           O  
+ATOM    343  CB  GLU A1571      33.499  -3.498   3.909  1.00 31.00           C  
+ATOM    344  CG  GLU A1571      34.829  -3.498   3.158  1.00 37.29           C  
+ATOM    345  CD  GLU A1571      35.797  -2.455   3.678  1.00 42.25           C  
+ATOM    346  OE1 GLU A1571      35.376  -1.452   4.324  1.00 48.00           O  
+ATOM    347  OE2 GLU A1571      37.010  -2.654   3.451  1.00 49.51           O  
+ATOM    348  N   ALA A1572      31.347  -4.963   5.556  1.00 25.62           N  
+ATOM    349  CA  ALA A1572      30.328  -4.818   6.590  1.00 24.52           C  
+ATOM    350  C   ALA A1572      30.135  -3.356   6.914  1.00 23.42           C  
+ATOM    351  O   ALA A1572      31.124  -2.645   7.188  1.00 22.74           O  
+ATOM    352  CB  ALA A1572      30.798  -5.571   7.911  1.00 23.76           C  
+ATOM    353  N   GLY A1573      28.886  -2.900   6.943  1.00 22.14           N  
+ATOM    354  CA  GLY A1573      28.595  -1.530   7.362  1.00 22.41           C  
+ATOM    355  C   GLY A1573      28.860  -0.480   6.264  1.00 23.09           C  
+ATOM    356  O   GLY A1573      28.658   0.699   6.495  1.00 23.68           O  
+ATOM    357  N   LYS A1574      29.266  -0.920   5.078  1.00 21.90           N  
+ATOM    358  CA  LYS A1574      29.646   0.019   3.999  1.00 22.64           C  
+ATOM    359  C   LYS A1574      28.501   0.104   3.011  1.00 22.63           C  
+ATOM    360  O   LYS A1574      27.912  -0.910   2.645  1.00 22.94           O  
+ATOM    361  CB  LYS A1574      30.907  -0.443   3.294  1.00 23.61           C  
+ATOM    362  CG  LYS A1574      31.421   0.484   2.188  1.00 27.21           C  
+ATOM    363  CD  LYS A1574      32.793  -0.061   1.767  1.00 31.40           C  
+ATOM    364  CE  LYS A1574      33.570   0.853   0.853  1.00 35.59           C  
+ATOM    365  NZ  LYS A1574      34.824   0.124   0.458  1.00 36.69           N  
+ATOM    366  N   PHE A1575      28.178   1.322   2.588  1.00 22.61           N  
+ATOM    367  CA  PHE A1575      27.129   1.559   1.603  1.00 23.71           C  
+ATOM    368  C   PHE A1575      27.674   2.467   0.522  1.00 26.38           C  
+ATOM    369  O   PHE A1575      28.451   3.383   0.814  1.00 27.90           O  
+ATOM    370  CB  PHE A1575      25.933   2.230   2.224  1.00 23.42           C  
+ATOM    371  CG  PHE A1575      25.334   1.430   3.317  1.00 24.89           C  
+ATOM    372  CD1 PHE A1575      24.339   0.520   3.059  1.00 27.97           C  
+ATOM    373  CD2 PHE A1575      25.810   1.551   4.600  1.00 25.59           C  
+ATOM    374  CE1 PHE A1575      23.782  -0.239   4.088  1.00 32.68           C  
+ATOM    375  CE2 PHE A1575      25.245   0.782   5.646  1.00 24.83           C  
+ATOM    376  CZ  PHE A1575      24.257  -0.109   5.386  1.00 30.19           C  
+ATOM    377  N   GLU A1576      27.326   2.140  -0.714  1.00 26.84           N  
+ATOM    378  CA  GLU A1576      27.787   2.893  -1.853  1.00 28.07           C  
+ATOM    379  C   GLU A1576      26.652   3.828  -2.210  1.00 26.54           C  
+ATOM    380  O   GLU A1576      25.512   3.392  -2.350  1.00 24.74           O  
+ATOM    381  CB  GLU A1576      28.110   1.922  -2.980  1.00 28.63           C  
+ATOM    382  CG  GLU A1576      28.704   2.575  -4.182  1.00 37.02           C  
+ATOM    383  CD  GLU A1576      29.335   1.529  -5.100  1.00 43.74           C  
+ATOM    384  OE1 GLU A1576      30.482   1.116  -4.805  1.00 48.64           O  
+ATOM    385  OE2 GLU A1576      28.656   1.101  -6.068  1.00 50.41           O  
+ATOM    386  N   VAL A1577      26.954   5.123  -2.267  1.00 27.00           N  
+ATOM    387  CA  VAL A1577      25.963   6.135  -2.598  1.00 26.87           C  
+ATOM    388  C   VAL A1577      26.306   6.672  -3.977  1.00 27.35           C  
+ATOM    389  O   VAL A1577      27.420   7.121  -4.220  1.00 26.45           O  
+ATOM    390  CB  VAL A1577      25.931   7.300  -1.597  1.00 27.72           C  
+ATOM    391  CG1 VAL A1577      24.773   8.245  -1.908  1.00 27.36           C  
+ATOM    392  CG2 VAL A1577      25.779   6.770  -0.173  1.00 29.61           C  
+ATOM    393  N   ASN A1578      25.345   6.567  -4.872  1.00 26.64           N  
+ATOM    394  CA  ASN A1578      25.434   7.135  -6.186  1.00 27.38           C  
+ATOM    395  C   ASN A1578      24.384   8.221  -6.187  1.00 27.55           C  
+ATOM    396  O   ASN A1578      23.427   8.206  -5.356  1.00 27.69           O  
+ATOM    397  CB  ASN A1578      25.145   6.052  -7.229  1.00 27.79           C  
+ATOM    398  CG  ASN A1578      26.342   5.224  -7.518  1.00 31.91           C  
+ATOM    399  OD1 ASN A1578      27.283   5.701  -8.163  1.00 33.78           O  
+ATOM    400  ND2 ASN A1578      26.349   3.979  -7.044  1.00 32.37           N  
+ATOM    401  N   ALA A1579      24.570   9.213  -7.058  1.00 25.78           N  
+ATOM    402  CA  ALA A1579      23.618  10.274  -7.175  1.00 25.16           C  
+ATOM    403  C   ALA A1579      23.680  10.879  -8.572  1.00 26.28           C  
+ATOM    404  O   ALA A1579      24.729  10.790  -9.261  1.00 25.05           O  
+ATOM    405  CB  ALA A1579      23.838  11.348  -6.141  1.00 24.25           C  
+ATOM    406  N   LYS A1580      22.562  11.484  -8.958  1.00 26.24           N  
+ATOM    407  CA  LYS A1580      22.466  12.204 -10.241  1.00 26.90           C  
+ATOM    408  C   LYS A1580      21.804  13.500  -9.888  1.00 26.64           C  
+ATOM    409  O   LYS A1580      20.689  13.494  -9.360  1.00 27.99           O  
+ATOM    410  CB  LYS A1580      21.666  11.375 -11.262  1.00 26.75           C  
+ATOM    411  CG  LYS A1580      21.673  11.957 -12.686  1.00 31.42           C  
+ATOM    412  N   PHE A1581      22.524  14.617 -10.014  1.00 26.77           N  
+ATOM    413  CA  PHE A1581      22.001  15.911  -9.657  1.00 26.85           C  
+ATOM    414  C   PHE A1581      21.606  16.622 -10.981  1.00 29.50           C  
+ATOM    415  O   PHE A1581      22.468  16.947 -11.780  1.00 27.01           O  
+ATOM    416  CB  PHE A1581      23.054  16.780  -8.964  1.00 27.79           C  
+ATOM    417  CG  PHE A1581      23.206  16.544  -7.489  1.00 26.52           C  
+ATOM    418  CD1 PHE A1581      23.019  17.578  -6.585  1.00 29.95           C  
+ATOM    419  CD2 PHE A1581      23.565  15.299  -7.000  1.00 28.27           C  
+ATOM    420  CE1 PHE A1581      23.159  17.373  -5.216  1.00 30.45           C  
+ATOM    421  CE2 PHE A1581      23.725  15.082  -5.597  1.00 28.48           C  
+ATOM    422  CZ  PHE A1581      23.519  16.113  -4.713  1.00 28.45           C  
+ATOM    423  N   LEU A1582      20.323  16.882 -11.186  1.00 30.98           N  
+ATOM    424  CA  LEU A1582      19.897  17.595 -12.397  1.00 33.40           C  
+ATOM    425  C   LEU A1582      20.487  16.975 -13.634  1.00 34.45           C  
+ATOM    426  O   LEU A1582      21.017  17.696 -14.496  1.00 35.99           O  
+ATOM    427  CB  LEU A1582      20.325  19.062 -12.326  1.00 33.45           C  
+ATOM    428  CG  LEU A1582      20.072  19.818 -11.026  1.00 36.13           C  
+ATOM    429  CD1 LEU A1582      20.372  21.344 -11.101  1.00 37.33           C  
+ATOM    430  CD2 LEU A1582      18.625  19.584 -10.597  1.00 38.11           C  
+ATOM    431  N   GLY A1583      20.431  15.646 -13.725  1.00 33.66           N  
+ATOM    432  CA  GLY A1583      20.914  14.950 -14.892  1.00 34.48           C  
+ATOM    433  C   GLY A1583      22.400  14.601 -14.933  1.00 33.35           C  
+ATOM    434  O   GLY A1583      22.814  13.828 -15.798  1.00 35.50           O  
+ATOM    435  N   VAL A1584      23.182  15.102 -13.974  1.00 30.61           N  
+ATOM    436  CA  VAL A1584      24.619  14.902 -13.968  1.00 29.09           C  
+ATOM    437  C   VAL A1584      25.023  13.796 -12.983  1.00 27.93           C  
+ATOM    438  O   VAL A1584      24.687  13.901 -11.799  1.00 25.73           O  
+ATOM    439  CB  VAL A1584      25.325  16.207 -13.586  1.00 29.38           C  
+ATOM    440  CG1 VAL A1584      26.831  16.001 -13.524  1.00 29.20           C  
+ATOM    441  CG2 VAL A1584      24.951  17.374 -14.603  1.00 32.01           C  
+ATOM    442  N   ASP A1585      25.690  12.768 -13.489  1.00 27.90           N  
+ATOM    443  CA  ASP A1585      26.189  11.647 -12.683  1.00 28.25           C  
+ATOM    444  C   ASP A1585      27.285  12.139 -11.714  1.00 27.44           C  
+ATOM    445  O   ASP A1585      28.257  12.779 -12.122  1.00 25.26           O  
+ATOM    446  CB  ASP A1585      26.739  10.526 -13.571  1.00 30.57           C  
+ATOM    447  CG  ASP A1585      25.639   9.852 -14.487  1.00 36.80           C  
+ATOM    448  OD1 ASP A1585      24.539   9.525 -13.991  1.00 43.26           O  
+ATOM    449  OD2 ASP A1585      25.924   9.637 -15.703  1.00 46.34           O  
+ATOM    450  N   MET A1586      27.123  11.827 -10.428  1.00 24.47           N  
+ATOM    451  CA  MET A1586      28.110  12.176  -9.434  1.00 23.99           C  
+ATOM    452  C   MET A1586      29.059  11.025  -9.172  1.00 24.14           C  
+ATOM    453  O   MET A1586      28.767   9.863  -9.469  1.00 24.34           O  
+ATOM    454  CB  MET A1586      27.448  12.601  -8.112  1.00 25.10           C  
+ATOM    455  CG  MET A1586      26.377  13.627  -8.280  1.00 24.78           C  
+ATOM    456  SD  MET A1586      26.961  15.200  -9.001  1.00 26.97           S  
+ATOM    457  CE  MET A1586      27.935  15.860  -7.682  1.00 30.35           C  
+ATOM    458  N   GLU A1587      30.208  11.368  -8.617  1.00 25.49           N  
+ATOM    459  CA  GLU A1587      31.209  10.400  -8.252  1.00 27.88           C  
+ATOM    460  C   GLU A1587      30.650   9.588  -7.074  1.00 28.95           C  
+ATOM    461  O   GLU A1587      30.150  10.166  -6.118  1.00 25.69           O  
+ATOM    462  CB  GLU A1587      32.501  11.109  -7.845  1.00 29.34           C  
+ATOM    463  CG  GLU A1587      33.727  10.246  -7.691  1.00 36.21           C  
+ATOM    464  CD  GLU A1587      34.193   9.545  -8.978  1.00 41.51           C  
+ATOM    465  OE1 GLU A1587      33.903  10.001 -10.123  1.00 47.10           O  
+ATOM    466  OE2 GLU A1587      34.886   8.530  -8.830  1.00 44.77           O  
+ATOM    467  N   ARG A1588      30.678   8.278  -7.229  1.00 30.30           N  
+ATOM    468  CA  ARG A1588      30.338   7.326  -6.190  1.00 34.01           C  
+ATOM    469  C   ARG A1588      31.123   7.676  -4.955  1.00 34.59           C  
+ATOM    470  O   ARG A1588      32.300   8.032  -5.055  1.00 35.55           O  
+ATOM    471  CB  ARG A1588      30.832   5.946  -6.607  1.00 35.29           C  
+ATOM    472  CG  ARG A1588      29.867   4.805  -6.576  1.00 40.32           C  
+ATOM    473  CD  ARG A1588      30.449   3.681  -7.498  1.00 46.40           C  
+ATOM    474  NE  ARG A1588      31.778   3.275  -7.021  1.00 51.78           N  
+ATOM    475  CZ  ARG A1588      32.761   2.739  -7.761  1.00 57.47           C  
+ATOM    476  NH1 ARG A1588      32.607   2.503  -9.063  1.00 59.41           N  
+ATOM    477  NH2 ARG A1588      33.921   2.424  -7.179  1.00 58.27           N  
+ATOM    478  N   PHE A1589      30.512   7.553  -3.799  1.00 35.27           N  
+ATOM    479  CA  PHE A1589      31.334   7.490  -2.591  1.00 36.68           C  
+ATOM    480  C   PHE A1589      30.705   6.532  -1.556  1.00 35.96           C  
+ATOM    481  O   PHE A1589      29.609   6.014  -1.756  1.00 35.52           O  
+ATOM    482  CB  PHE A1589      31.499   8.860  -1.997  1.00 37.36           C  
+ATOM    483  CG  PHE A1589      30.300   9.314  -1.311  1.00 39.97           C  
+ATOM    484  CD1 PHE A1589      30.190   9.166   0.064  1.00 42.59           C  
+ATOM    485  CD2 PHE A1589      29.263   9.844  -2.014  1.00 41.22           C  
+ATOM    486  CE1 PHE A1589      29.076   9.548   0.704  1.00 44.10           C  
+ATOM    487  CE2 PHE A1589      28.137  10.247  -1.366  1.00 44.95           C  
+ATOM    488  CZ  PHE A1589      28.037  10.099  -0.011  1.00 45.24           C  
+ATOM    489  N   GLN A1590      31.425   6.359  -0.462  1.00 35.04           N  
+ATOM    490  CA  GLN A1590      31.206   5.251   0.448  1.00 35.16           C  
+ATOM    491  C   GLN A1590      30.827   5.795   1.809  1.00 33.53           C  
+ATOM    492  O   GLN A1590      31.519   6.696   2.326  1.00 34.27           O  
+ATOM    493  CB  GLN A1590      32.461   4.402   0.521  1.00 36.04           C  
+ATOM    494  CG  GLN A1590      32.998   3.851  -0.813  1.00 39.64           C  
+ATOM    495  CD  GLN A1590      32.005   3.023  -1.629  1.00 45.07           C  
+ATOM    496  OE1 GLN A1590      31.295   2.150  -1.101  1.00 48.21           O  
+ATOM    497  NE2 GLN A1590      31.973   3.278  -2.945  1.00 46.25           N  
+ATOM    498  N   LEU A1591      29.671   5.347   2.323  1.00 30.45           N  
+ATOM    499  CA  LEU A1591      29.195   5.691   3.665  1.00 29.93           C  
+ATOM    500  C   LEU A1591      29.529   4.466   4.530  1.00 28.42           C  
+ATOM    501  O   LEU A1591      29.282   3.343   4.115  1.00 27.64           O  
+ATOM    502  CB  LEU A1591      27.670   5.890   3.712  1.00 30.26           C  
+ATOM    503  CG  LEU A1591      26.886   7.178   3.459  1.00 35.18           C  
+ATOM    504  CD1 LEU A1591      25.423   6.857   3.609  1.00 34.34           C  
+ATOM    505  CD2 LEU A1591      27.282   8.250   4.488  1.00 37.04           C  
+ATOM    506  N   HIS A1592      30.080   4.702   5.713  1.00 27.09           N  
+ATOM    507  CA  HIS A1592      30.334   3.646   6.667  1.00 26.46           C  
+ATOM    508  C   HIS A1592      29.447   3.867   7.885  1.00 24.61           C  
+ATOM    509  O   HIS A1592      29.433   4.944   8.494  1.00 23.97           O  
+ATOM    510  CB  HIS A1592      31.805   3.634   7.041  1.00 27.43           C  
+ATOM    511  CG  HIS A1592      32.691   3.243   5.908  1.00 30.71           C  
+ATOM    512  ND1 HIS A1592      33.009   1.930   5.640  1.00 32.12           N  
+ATOM    513  CD2 HIS A1592      33.311   3.987   4.956  1.00 32.48           C  
+ATOM    514  CE1 HIS A1592      33.819   1.882   4.595  1.00 34.30           C  
+ATOM    515  NE2 HIS A1592      34.000   3.113   4.147  1.00 33.28           N  
+ATOM    516  N   TYR A1593      28.701   2.833   8.230  1.00 22.64           N  
+ATOM    517  CA  TYR A1593      27.777   2.921   9.332  1.00 22.09           C  
+ATOM    518  C   TYR A1593      28.518   3.344  10.610  1.00 21.36           C  
+ATOM    519  O   TYR A1593      28.015   4.177  11.376  1.00 21.27           O  
+ATOM    520  CB  TYR A1593      27.122   1.574   9.503  1.00 22.62           C  
+ATOM    521  CG  TYR A1593      25.887   1.609  10.335  1.00 24.69           C  
+ATOM    522  CD1 TYR A1593      24.644   1.918   9.789  1.00 27.54           C  
+ATOM    523  CD2 TYR A1593      25.972   1.412  11.707  1.00 26.78           C  
+ATOM    524  CE1 TYR A1593      23.510   1.930  10.584  1.00 26.83           C  
+ATOM    525  CE2 TYR A1593      24.873   1.456  12.470  1.00 27.51           C  
+ATOM    526  CZ  TYR A1593      23.651   1.689  11.924  1.00 28.80           C  
+ATOM    527  OH  TYR A1593      22.591   1.698  12.787  1.00 33.48           O  
+ATOM    528  N   GLN A1594      29.734   2.830  10.813  1.00 21.75           N  
+ATOM    529  CA  GLN A1594      30.492   3.138  12.037  1.00 22.58           C  
+ATOM    530  C   GLN A1594      30.879   4.618  12.121  1.00 22.68           C  
+ATOM    531  O   GLN A1594      30.877   5.222  13.207  1.00 22.68           O  
+ATOM    532  CB  GLN A1594      31.723   2.264  12.169  1.00 21.61           C  
+ATOM    533  CG  GLN A1594      32.502   2.490  13.502  1.00 25.82           C  
+ATOM    534  CD  GLN A1594      31.719   2.183  14.792  1.00 26.36           C  
+ATOM    535  OE1 GLN A1594      30.832   1.290  14.831  1.00 26.88           O  
+ATOM    536  NE2 GLN A1594      32.028   2.948  15.870  1.00 26.81           N  
+ATOM    537  N   ASP A1595      31.128   5.234  10.965  1.00 22.85           N  
+ATOM    538  CA  ASP A1595      31.382   6.685  10.911  1.00 23.49           C  
+ATOM    539  C   ASP A1595      30.128   7.486  11.316  1.00 22.85           C  
+ATOM    540  O   ASP A1595      30.214   8.468  12.050  1.00 23.09           O  
+ATOM    541  CB  ASP A1595      31.880   7.114   9.511  1.00 24.93           C  
+ATOM    542  CG  ASP A1595      33.257   6.580   9.179  1.00 27.06           C  
+ATOM    543  OD1 ASP A1595      34.025   6.218  10.069  1.00 29.45           O  
+ATOM    544  OD2 ASP A1595      33.575   6.510   8.001  1.00 30.38           O  
+ATOM    545  N   LEU A1596      28.952   7.080  10.840  1.00 21.26           N  
+ATOM    546  CA  LEU A1596      27.716   7.697  11.247  1.00 21.52           C  
+ATOM    547  C   LEU A1596      27.471   7.528  12.771  1.00 20.60           C  
+ATOM    548  O   LEU A1596      27.035   8.458  13.447  1.00 20.09           O  
+ATOM    549  CB  LEU A1596      26.546   7.080  10.484  1.00 20.88           C  
+ATOM    550  CG  LEU A1596      26.558   7.293   8.969  1.00 25.11           C  
+ATOM    551  CD1 LEU A1596      25.373   6.536   8.369  1.00 24.51           C  
+ATOM    552  CD2 LEU A1596      26.494   8.794   8.654  1.00 29.06           C  
+ATOM    553  N   LEU A1597      27.714   6.340  13.289  1.00 20.51           N  
+ATOM    554  CA  LEU A1597      27.603   6.122  14.757  1.00 20.66           C  
+ATOM    555  C   LEU A1597      28.565   7.017  15.504  1.00 20.47           C  
+ATOM    556  O   LEU A1597      28.223   7.533  16.544  1.00 19.82           O  
+ATOM    557  CB  LEU A1597      27.826   4.668  15.146  1.00 20.28           C  
+ATOM    558  CG  LEU A1597      26.801   3.621  14.695  1.00 19.28           C  
+ATOM    559  CD1 LEU A1597      27.090   2.212  15.284  1.00 19.29           C  
+ATOM    560  CD2 LEU A1597      25.346   4.078  15.077  1.00 23.50           C  
+ATOM    561  N   GLN A1598      29.762   7.218  14.975  1.00 20.97           N  
+ATOM    562  CA  GLN A1598      30.738   8.091  15.650  1.00 22.33           C  
+ATOM    563  C   GLN A1598      30.240   9.561  15.648  1.00 22.60           C  
+ATOM    564  O   GLN A1598      30.319  10.276  16.639  1.00 22.17           O  
+ATOM    565  CB  GLN A1598      32.090   7.971  14.989  1.00 22.05           C  
+ATOM    566  CG  GLN A1598      33.228   8.848  15.560  1.00 24.08           C  
+ATOM    567  CD  GLN A1598      33.571   8.487  16.963  1.00 28.19           C  
+ATOM    568  OE1 GLN A1598      33.485   7.308  17.333  1.00 28.75           O  
+ATOM    569  NE2 GLN A1598      33.978   9.493  17.770  1.00 30.04           N  
+ATOM    570  N   LEU A1599      29.688  10.005  14.521  1.00 23.21           N  
+ATOM    571  CA  LEU A1599      29.086  11.329  14.468  1.00 22.07           C  
+ATOM    572  C   LEU A1599      28.002  11.481  15.495  1.00 23.16           C  
+ATOM    573  O   LEU A1599      27.994  12.464  16.253  1.00 22.96           O  
+ATOM    574  CB  LEU A1599      28.549  11.619  13.069  1.00 23.81           C  
+ATOM    575  CG  LEU A1599      29.645  11.882  12.050  1.00 21.92           C  
+ATOM    576  CD1 LEU A1599      28.973  12.156  10.644  1.00 21.97           C  
+ATOM    577  CD2 LEU A1599      30.573  13.075  12.391  1.00 24.37           C  
+ATOM    578  N   GLN A1600      27.115  10.495  15.543  1.00 22.41           N  
+ATOM    579  CA  GLN A1600      25.997  10.518  16.436  1.00 24.71           C  
+ATOM    580  C   GLN A1600      26.478  10.550  17.912  1.00 25.69           C  
+ATOM    581  O   GLN A1600      25.956  11.327  18.736  1.00 26.12           O  
+ATOM    582  CB  GLN A1600      25.100   9.324  16.162  1.00 24.75           C  
+ATOM    583  CG  GLN A1600      23.861   9.254  17.020  1.00 28.00           C  
+ATOM    584  CD  GLN A1600      23.100   7.975  16.816  1.00 30.67           C  
+ATOM    585  OE1 GLN A1600      23.603   6.894  17.090  1.00 30.21           O  
+ATOM    586  NE2 GLN A1600      21.857   8.095  16.358  1.00 28.58           N  
+ATOM    587  N   TYR A1601      27.526   9.803  18.174  1.00 26.14           N  
+ATOM    588  CA  TYR A1601      28.100   9.692  19.543  1.00 27.50           C  
+ATOM    589  C   TYR A1601      28.692  11.058  19.975  1.00 28.90           C  
+ATOM    590  O   TYR A1601      28.589  11.478  21.154  1.00 29.10           O  
+ATOM    591  CB  TYR A1601      29.132   8.575  19.555  1.00 27.53           C  
+ATOM    592  CG  TYR A1601      29.760   8.355  20.927  1.00 29.74           C  
+ATOM    593  CD1 TYR A1601      29.103   7.571  21.876  1.00 34.47           C  
+ATOM    594  CD2 TYR A1601      30.972   8.965  21.280  1.00 34.67           C  
+ATOM    595  CE1 TYR A1601      29.652   7.372  23.161  1.00 35.35           C  
+ATOM    596  CE2 TYR A1601      31.527   8.792  22.578  1.00 36.34           C  
+ATOM    597  CZ  TYR A1601      30.856   7.991  23.493  1.00 37.21           C  
+ATOM    598  OH  TYR A1601      31.368   7.797  24.765  1.00 39.45           O  
+ATOM    599  N   GLU A1602      29.308  11.736  19.008  1.00 28.36           N  
+ATOM    600  CA  GLU A1602      29.926  13.058  19.170  1.00 30.39           C  
+ATOM    601  C   GLU A1602      28.911  14.209  19.229  1.00 30.44           C  
+ATOM    602  O   GLU A1602      29.300  15.355  19.437  1.00 32.02           O  
+ATOM    603  CB  GLU A1602      30.939  13.324  18.034  1.00 30.35           C  
+ATOM    604  CG  GLU A1602      32.226  12.476  18.058  1.00 33.45           C  
+ATOM    605  CD  GLU A1602      33.040  12.513  16.757  1.00 35.77           C  
+ATOM    606  OE1 GLU A1602      32.543  13.028  15.708  1.00 43.33           O  
+ATOM    607  OE2 GLU A1602      34.182  12.008  16.736  1.00 37.30           O  
+ATOM    608  N   GLY A1603      27.645  13.903  19.000  1.00 29.48           N  
+ATOM    609  CA  GLY A1603      26.579  14.893  19.025  1.00 29.25           C  
+ATOM    610  C   GLY A1603      26.497  15.718  17.764  1.00 27.32           C  
+ATOM    611  O   GLY A1603      25.962  16.814  17.793  1.00 27.78           O  
+ATOM    612  N   VAL A1604      27.016  15.201  16.653  1.00 26.34           N  
+ATOM    613  CA  VAL A1604      27.006  15.921  15.372  1.00 25.03           C  
+ATOM    614  C   VAL A1604      25.635  15.663  14.686  1.00 24.59           C  
+ATOM    615  O   VAL A1604      25.199  14.518  14.566  1.00 25.89           O  
+ATOM    616  CB  VAL A1604      28.190  15.506  14.483  1.00 24.96           C  
+ATOM    617  CG1 VAL A1604      28.029  16.121  13.052  1.00 24.66           C  
+ATOM    618  CG2 VAL A1604      29.560  15.930  15.152  1.00 26.95           C  
+ATOM    619  N   ALA A1605      24.949  16.724  14.279  1.00 23.85           N  
+ATOM    620  CA  ALA A1605      23.610  16.606  13.769  1.00 23.84           C  
+ATOM    621  C   ALA A1605      23.595  16.207  12.320  1.00 24.14           C  
+ATOM    622  O   ALA A1605      22.695  15.519  11.919  1.00 22.73           O  
+ATOM    623  CB  ALA A1605      22.803  17.901  13.898  1.00 25.31           C  
+ATOM    624  N   VAL A1606      24.558  16.701  11.563  1.00 26.38           N  
+ATOM    625  CA  VAL A1606      24.533  16.587  10.114  1.00 28.20           C  
+ATOM    626  C   VAL A1606      25.874  16.160   9.521  1.00 28.85           C  
+ATOM    627  O   VAL A1606      26.956  16.313  10.125  1.00 28.21           O  
+ATOM    628  CB  VAL A1606      24.077  17.922   9.449  1.00 29.40           C  
+ATOM    629  CG1 VAL A1606      22.764  18.430  10.066  1.00 28.50           C  
+ATOM    630  CG2 VAL A1606      25.170  18.990   9.509  1.00 33.37           C  
+ATOM    631  N   MET A1607      25.791  15.591   8.333  1.00 28.75           N  
+ATOM    632  CA  MET A1607      26.962  15.285   7.560  1.00 29.81           C  
+ATOM    633  C   MET A1607      26.700  15.788   6.141  1.00 29.74           C  
+ATOM    634  O   MET A1607      25.552  15.948   5.775  1.00 27.88           O  
+ATOM    635  CB  MET A1607      27.325  13.816   7.671  1.00 31.21           C  
+ATOM    636  CG  MET A1607      26.698  12.764   6.774  1.00 34.90           C  
+ATOM    637  SD  MET A1607      27.789  11.276   6.532  1.00 41.54           S  
+ATOM    638  CE  MET A1607      29.057  11.898   5.420  1.00 46.47           C  
+ATOM    639  N   LYS A1608      27.758  16.111   5.420  1.00 30.03           N  
+ATOM    640  CA  LYS A1608      27.625  16.685   4.084  1.00 32.33           C  
+ATOM    641  C   LYS A1608      27.922  15.578   3.096  1.00 32.25           C  
+ATOM    642  O   LYS A1608      28.871  14.787   3.283  1.00 31.58           O  
+ATOM    643  CB  LYS A1608      28.569  17.871   3.863  1.00 33.19           C  
+ATOM    644  CG  LYS A1608      28.076  19.186   4.416  1.00 36.90           C  
+ATOM    645  CD  LYS A1608      28.880  20.383   3.853  1.00 40.98           C  
+ATOM    646  N   LEU A1609      27.060  15.453   2.097  1.00 32.90           N  
+ATOM    647  CA  LEU A1609      27.290  14.512   0.993  1.00 34.10           C  
+ATOM    648  C   LEU A1609      27.466  15.342  -0.268  1.00 34.58           C  
+ATOM    649  O   LEU A1609      26.827  16.396  -0.427  1.00 35.34           O  
+ATOM    650  CB  LEU A1609      26.118  13.561   0.804  1.00 34.18           C  
+ATOM    651  CG  LEU A1609      25.568  12.731   1.958  1.00 36.72           C  
+ATOM    652  CD1 LEU A1609      24.465  11.826   1.430  1.00 38.53           C  
+ATOM    653  CD2 LEU A1609      26.645  11.908   2.615  1.00 38.06           C  
+ATOM    654  N   PHE A1610      28.353  14.901  -1.152  1.00 35.56           N  
+ATOM    655  CA  PHE A1610      28.614  15.617  -2.396  1.00 36.40           C  
+ATOM    656  C   PHE A1610      28.835  17.110  -2.161  1.00 37.24           C  
+ATOM    657  O   PHE A1610      28.298  17.923  -2.896  1.00 38.77           O  
+ATOM    658  CB  PHE A1610      27.432  15.377  -3.364  1.00 35.91           C  
+ATOM    659  CG  PHE A1610      27.131  13.925  -3.600  1.00 36.99           C  
+ATOM    660  CD1 PHE A1610      27.994  13.149  -4.383  1.00 37.59           C  
+ATOM    661  CD2 PHE A1610      26.041  13.307  -2.993  1.00 38.45           C  
+ATOM    662  CE1 PHE A1610      27.735  11.810  -4.595  1.00 36.91           C  
+ATOM    663  CE2 PHE A1610      25.777  11.935  -3.180  1.00 40.41           C  
+ATOM    664  CZ  PHE A1610      26.625  11.189  -3.995  1.00 41.30           C  
+ATOM    665  N   ASN A1611      29.570  17.473  -1.100  1.00 37.87           N  
+ATOM    666  CA  ASN A1611      29.907  18.881  -0.766  1.00 37.73           C  
+ATOM    667  C   ASN A1611      28.774  19.838  -0.301  1.00 37.72           C  
+ATOM    668  O   ASN A1611      28.943  20.599   0.648  1.00 39.88           O  
+ATOM    669  CB  ASN A1611      30.678  19.536  -1.914  1.00 39.04           C  
+ATOM    670  N   LYS A1612      27.618  19.798  -0.936  1.00 36.27           N  
+ATOM    671  CA  LYS A1612      26.560  20.749  -0.617  1.00 34.92           C  
+ATOM    672  C   LYS A1612      25.263  20.142  -0.091  1.00 31.93           C  
+ATOM    673  O   LYS A1612      24.359  20.893   0.275  1.00 31.71           O  
+ATOM    674  CB  LYS A1612      26.282  21.618  -1.843  1.00 35.67           C  
+ATOM    675  CG  LYS A1612      27.395  22.644  -2.144  1.00 39.70           C  
+ATOM    676  CD  LYS A1612      27.013  23.590  -3.277  1.00 43.58           C  
+ATOM    677  CE  LYS A1612      28.045  24.703  -3.453  1.00 44.99           C  
+ATOM    678  NZ  LYS A1612      27.764  25.483  -4.699  1.00 46.98           N  
+ATOM    679  N   ALA A1613      25.145  18.819  -0.028  1.00 29.74           N  
+ATOM    680  CA  ALA A1613      23.925  18.196   0.498  1.00 28.63           C  
+ATOM    681  C   ALA A1613      24.098  17.853   1.961  1.00 28.13           C  
+ATOM    682  O   ALA A1613      24.956  17.057   2.292  1.00 31.56           O  
+ATOM    683  CB  ALA A1613      23.554  16.938  -0.283  1.00 28.61           C  
+ATOM    684  N   LYS A1614      23.280  18.389   2.828  1.00 26.90           N  
+ATOM    685  CA  LYS A1614      23.435  18.125   4.255  1.00 27.05           C  
+ATOM    686  C   LYS A1614      22.362  17.147   4.643  1.00 24.41           C  
+ATOM    687  O   LYS A1614      21.193  17.331   4.277  1.00 24.27           O  
+ATOM    688  CB  LYS A1614      23.301  19.395   5.075  1.00 28.36           C  
+ATOM    689  CG  LYS A1614      24.488  20.346   5.036  1.00 34.57           C  
+ATOM    690  CD  LYS A1614      24.192  21.476   6.066  1.00 38.75           C  
+ATOM    691  CE  LYS A1614      25.409  22.309   6.471  1.00 42.95           C  
+ATOM    692  NZ  LYS A1614      25.052  23.146   7.693  1.00 44.81           N  
+ATOM    693  N   VAL A1615      22.737  16.078   5.338  1.00 22.25           N  
+ATOM    694  CA  VAL A1615      21.807  15.033   5.727  1.00 21.17           C  
+ATOM    695  C   VAL A1615      21.842  14.900   7.239  1.00 21.51           C  
+ATOM    696  O   VAL A1615      22.917  15.126   7.853  1.00 21.07           O  
+ATOM    697  CB  VAL A1615      22.052  13.661   5.059  1.00 22.01           C  
+ATOM    698  CG1 VAL A1615      21.777  13.748   3.554  1.00 23.57           C  
+ATOM    699  CG2 VAL A1615      23.453  13.166   5.302  1.00 23.92           C  
+ATOM    700  N   ASN A1616      20.690  14.608   7.820  1.00 19.54           N  
+ATOM    701  CA  ASN A1616      20.579  14.450   9.260  1.00 20.13           C  
+ATOM    702  C   ASN A1616      21.118  13.071   9.639  1.00 19.48           C  
+ATOM    703  O   ASN A1616      20.652  12.072   9.148  1.00 18.79           O  
+ATOM    704  CB  ASN A1616      19.127  14.540   9.655  1.00 20.91           C  
+ATOM    705  CG  ASN A1616      18.935  14.385  11.149  1.00 22.74           C  
+ATOM    706  OD1 ASN A1616      18.651  13.302  11.613  1.00 21.79           O  
+ATOM    707  ND2 ASN A1616      19.168  15.465  11.901  1.00 26.44           N  
+ATOM    708  N   VAL A1617      22.120  13.033  10.514  1.00 19.21           N  
+ATOM    709  CA  VAL A1617      22.795  11.802  10.870  1.00 18.96           C  
+ATOM    710  C   VAL A1617      21.810  10.811  11.510  1.00 19.52           C  
+ATOM    711  O   VAL A1617      21.772   9.639  11.131  1.00 19.43           O  
+ATOM    712  CB  VAL A1617      24.014  12.099  11.805  1.00 19.14           C  
+ATOM    713  CG1 VAL A1617      24.578  10.796  12.387  1.00 20.54           C  
+ATOM    714  CG2 VAL A1617      25.122  12.842  11.056  1.00 17.73           C  
+ATOM    715  N   ASN A1618      20.992  11.240  12.490  1.00 20.51           N  
+ATOM    716  CA  ASN A1618      20.090  10.311  13.140  1.00 20.68           C  
+ATOM    717  C   ASN A1618      19.120   9.661  12.163  1.00 20.44           C  
+ATOM    718  O   ASN A1618      18.880   8.453  12.229  1.00 19.42           O  
+ATOM    719  CB  ASN A1618      19.284  11.016  14.241  1.00 21.83           C  
+ATOM    720  CG  ASN A1618      20.129  11.339  15.469  1.00 26.97           C  
+ATOM    721  OD1 ASN A1618      21.184  10.756  15.639  1.00 28.60           O  
+ATOM    722  ND2 ASN A1618      19.657  12.255  16.326  1.00 28.73           N  
+ATOM    723  N   LEU A1619      18.551  10.467  11.266  1.00 20.28           N  
+ATOM    724  CA  LEU A1619      17.545   9.938  10.375  1.00 20.37           C  
+ATOM    725  C   LEU A1619      18.142   9.121   9.213  1.00 19.55           C  
+ATOM    726  O   LEU A1619      17.487   8.162   8.722  1.00 19.71           O  
+ATOM    727  CB  LEU A1619      16.559  11.021   9.940  1.00 21.48           C  
+ATOM    728  CG  LEU A1619      15.591  11.419  11.071  1.00 24.15           C  
+ATOM    729  CD1 LEU A1619      14.855  12.692  10.673  1.00 28.98           C  
+ATOM    730  CD2 LEU A1619      14.633  10.304  11.421  1.00 30.56           C  
+ATOM    731  N   LEU A1620      19.380   9.422   8.846  1.00 19.62           N  
+ATOM    732  CA  LEU A1620      20.122   8.559   7.908  1.00 20.16           C  
+ATOM    733  C   LEU A1620      20.387   7.217   8.520  1.00 21.43           C  
+ATOM    734  O   LEU A1620      20.136   6.196   7.894  1.00 20.98           O  
+ATOM    735  CB  LEU A1620      21.394   9.213   7.414  1.00 20.07           C  
+ATOM    736  CG  LEU A1620      22.273   8.456   6.403  1.00 21.35           C  
+ATOM    737  CD1 LEU A1620      21.422   8.057   5.142  1.00 21.39           C  
+ATOM    738  CD2 LEU A1620      23.500   9.338   6.084  1.00 22.12           C  
+ATOM    739  N   ILE A1621      20.863   7.197   9.768  1.00 20.64           N  
+ATOM    740  CA  ILE A1621      21.056   5.923  10.469  1.00 20.75           C  
+ATOM    741  C   ILE A1621      19.757   5.105  10.486  1.00 22.04           C  
+ATOM    742  O   ILE A1621      19.760   3.873  10.214  1.00 22.79           O  
+ATOM    743  CB  ILE A1621      21.599   6.140  11.903  1.00 20.62           C  
+ATOM    744  CG1 ILE A1621      23.035   6.616  11.824  1.00 20.17           C  
+ATOM    745  CG2 ILE A1621      21.458   4.854  12.733  1.00 23.74           C  
+ATOM    746  CD1 ILE A1621      23.607   7.152  13.186  1.00 21.76           C  
+ATOM    747  N   PHE A1622      18.648   5.760  10.826  1.00 22.12           N  
+ATOM    748  CA  PHE A1622      17.347   5.111  10.860  1.00 23.57           C  
+ATOM    749  C   PHE A1622      16.942   4.560   9.496  1.00 23.62           C  
+ATOM    750  O   PHE A1622      16.569   3.408   9.391  1.00 22.55           O  
+ATOM    751  CB  PHE A1622      16.320   6.082  11.371  1.00 25.42           C  
+ATOM    752  CG  PHE A1622      14.922   5.513  11.440  1.00 30.53           C  
+ATOM    753  CD1 PHE A1622      14.641   4.451  12.266  1.00 36.46           C  
+ATOM    754  CD2 PHE A1622      13.900   6.081  10.704  1.00 38.96           C  
+ATOM    755  CE1 PHE A1622      13.330   3.943  12.356  1.00 40.07           C  
+ATOM    756  CE2 PHE A1622      12.597   5.583  10.782  1.00 41.19           C  
+ATOM    757  CZ  PHE A1622      12.327   4.516  11.605  1.00 41.51           C  
+ATOM    758  N   LEU A1623      17.111   5.338   8.440  1.00 24.90           N  
+ATOM    759  CA  LEU A1623      16.814   4.836   7.091  1.00 26.05           C  
+ATOM    760  C   LEU A1623      17.669   3.629   6.661  1.00 25.94           C  
+ATOM    761  O   LEU A1623      17.121   2.622   6.175  1.00 26.51           O  
+ATOM    762  CB  LEU A1623      16.982   5.946   6.069  1.00 26.12           C  
+ATOM    763  CG  LEU A1623      16.497   5.676   4.633  1.00 28.74           C  
+ATOM    764  CD1 LEU A1623      14.974   5.562   4.542  1.00 32.05           C  
+ATOM    765  CD2 LEU A1623      17.008   6.842   3.727  1.00 29.73           C  
+ATOM    766  N   LEU A1624      18.983   3.714   6.853  1.00 25.68           N  
+ATOM    767  CA  LEU A1624      19.866   2.585   6.617  1.00 27.30           C  
+ATOM    768  C   LEU A1624      19.465   1.329   7.433  1.00 29.26           C  
+ATOM    769  O   LEU A1624      19.377   0.230   6.865  1.00 31.55           O  
+ATOM    770  CB  LEU A1624      21.324   2.951   6.866  1.00 26.39           C  
+ATOM    771  CG  LEU A1624      21.928   4.022   5.959  1.00 26.15           C  
+ATOM    772  CD1 LEU A1624      23.362   4.301   6.444  1.00 29.95           C  
+ATOM    773  CD2 LEU A1624      21.935   3.637   4.507  1.00 28.37           C  
+ATOM    774  N   ASN A1625      19.162   1.501   8.705  1.00 30.32           N  
+ATOM    775  CA  ASN A1625      18.661   0.402   9.561  1.00 32.71           C  
+ATOM    776  C   ASN A1625      17.393  -0.273   9.022  1.00 33.55           C  
+ATOM    777  O   ASN A1625      17.305  -1.503   8.976  1.00 34.69           O  
+ATOM    778  CB  ASN A1625      18.269   0.896  10.964  1.00 33.13           C  
+ATOM    779  CG  ASN A1625      19.464   1.225  11.852  1.00 34.50           C  
+ATOM    780  OD1 ASN A1625      20.606   0.912  11.514  1.00 39.38           O  
+ATOM    781  ND2 ASN A1625      19.193   1.840  13.018  1.00 38.01           N  
+ATOM    782  N   LYS A1626      16.398   0.554   8.719  1.00 35.15           N  
+ATOM    783  CA  LYS A1626      15.085   0.110   8.300  1.00 37.16           C  
+ATOM    784  C   LYS A1626      15.170  -0.614   6.971  1.00 38.75           C  
+ATOM    785  O   LYS A1626      14.570  -1.695   6.787  1.00 37.54           O  
+ATOM    786  CB  LYS A1626      14.165   1.314   8.172  1.00 37.86           C  
+ATOM    787  CG  LYS A1626      12.698   1.043   7.904  1.00 40.36           C  
+ATOM    788  CD  LYS A1626      11.872   2.351   8.052  1.00 41.50           C  
+ATOM    789  N   LYS A1627      15.921  -0.036   6.045  1.00 39.45           N  
+ATOM    790  CA  LYS A1627      15.968  -0.559   4.690  1.00 41.23           C  
+ATOM    791  C   LYS A1627      16.996  -1.702   4.496  1.00 40.98           C  
+ATOM    792  O   LYS A1627      16.798  -2.561   3.640  1.00 42.18           O  
+ATOM    793  CB  LYS A1627      16.170   0.600   3.693  1.00 42.13           C  
+ATOM    794  CG  LYS A1627      15.116   1.733   3.832  1.00 45.29           C  
+ATOM    795  CD  LYS A1627      13.769   1.411   3.154  1.00 50.22           C  
+ATOM    796  CE  LYS A1627      12.563   1.911   3.976  1.00 51.97           C  
+ATOM    797  NZ  LYS A1627      11.324   2.120   3.141  1.00 53.88           N  
+ATOM    798  N   PHE A1628      18.060  -1.744   5.292  1.00 40.96           N  
+ATOM    799  CA  PHE A1628      19.156  -2.685   5.053  1.00 41.38           C  
+ATOM    800  C   PHE A1628      19.527  -3.617   6.214  1.00 43.28           C  
+ATOM    801  O   PHE A1628      19.685  -4.817   6.008  1.00 44.12           O  
+ATOM    802  CB  PHE A1628      20.427  -1.949   4.683  1.00 41.20           C  
+ATOM    803  CG  PHE A1628      20.374  -1.266   3.359  1.00 39.38           C  
+ATOM    804  CD1 PHE A1628      20.480   0.108   3.279  1.00 37.53           C  
+ATOM    805  CD2 PHE A1628      20.261  -2.009   2.180  1.00 39.39           C  
+ATOM    806  CE1 PHE A1628      20.460   0.752   2.055  1.00 35.35           C  
+ATOM    807  CE2 PHE A1628      20.231  -1.370   0.962  1.00 37.44           C  
+ATOM    808  CZ  PHE A1628      20.333   0.014   0.907  1.00 36.88           C  
+ATOM    809  N   LEU A1629      19.754  -3.053   7.396  1.00 44.58           N  
+ATOM    810  CA  LEU A1629      20.307  -3.824   8.533  1.00 45.25           C  
+ATOM    811  C   LEU A1629      19.280  -4.755   9.169  1.00 45.98           C  
+ATOM    812  O   LEU A1629      19.677  -5.710   9.841  1.00 44.33           O  
+ATOM    813  CB  LEU A1629      20.910  -2.899   9.594  1.00 45.65           C  
+ATOM    814  CG  LEU A1629      22.050  -1.994   9.100  1.00 46.44           C  
+ATOM    815  CD1 LEU A1629      22.786  -1.467  10.323  1.00 47.51           C  
+ATOM    816  CD2 LEU A1629      23.010  -2.717   8.134  1.00 43.71           C  
+ATOM    817  N   ARG A1630      17.988  -4.473   8.928  1.00 46.21           N  
+ATOM    818  CA  ARG A1630      16.873  -5.313   9.399  1.00 47.34           C  
+ATOM    819  C   ARG A1630      16.730  -6.564   8.515  1.00 47.46           C  
+ATOM    820  O   ARG A1630      16.516  -6.440   7.300  1.00 47.99           O  
+ATOM    821  CB  ARG A1630      15.554  -4.512   9.402  1.00 46.76           C  
+TER     822      ARG A1630                                                      
+HETATM  823  O   HOH A   1      30.789  -0.525  16.710  1.00 25.32           O  
+HETATM  824  O   HOH A   2      21.326  13.898  13.696  1.00 19.92           O  
+HETATM  825  O   HOH A   3      26.692   8.247  -8.914  1.00 26.60           O  
+HETATM  826  O   HOH A   4      29.005   0.005  13.052  0.50 27.33           O  
+HETATM  827  O   HOH A   5      24.405   2.809  -5.142  1.00 28.16           O  
+HETATM  828  O   HOH A   6      23.356  12.876  15.738  1.00 26.68           O  
+HETATM  829  O   HOH A   7      30.755   7.468   6.185  1.00 33.87           O  
+HETATM  830  O   HOH A   8      26.142   6.550  18.112  1.00 28.98           O  
+HETATM  831  O   HOH A   9      18.949  13.984 -11.998  1.00 36.73           O  
+HETATM  832  O   HOH A  10      11.410  19.463  -5.629  1.00 38.15           O  
+HETATM  833  O   HOH A  11      26.718  -4.561   6.355  1.00 29.68           O  
+HETATM  834  O   HOH A  12      33.869  12.130  13.344  1.00 36.00           O  
+HETATM  835  O   HOH A  13      10.145  13.039  -5.688  1.00 31.50           O  
+HETATM  836  O   HOH A  14       9.815  17.294  -0.579  0.50 27.81           O  
+HETATM  837  O   HOH A  15      33.729   6.368  19.836  1.00 33.15           O  
+HETATM  838  O   HOH A  16      31.786  -0.696  -1.715  1.00 40.29           O  
+HETATM  839  O   HOH A  17      16.822  23.624   4.277  1.00 36.42           O  
+HETATM  840  O   HOH A  18      12.446   9.392   8.725  1.00 33.99           O  
+HETATM  841  O   HOH A  19      25.906  12.678 -16.338  1.00 40.19           O  
+HETATM  842  O   HOH A  20      32.752   9.920  11.841  1.00 32.31           O  
+HETATM  843  O   HOH A  21      27.772  -4.256   3.119  1.00 43.45           O  
+HETATM  844  O   HOH A  22      34.045   4.917  15.808  1.00 27.95           O  
+HETATM  845  O   HOH A  23      14.643   8.018   8.024  1.00 34.47           O  
+HETATM  846  O   HOH A  24      15.585  16.275   9.880  1.00 33.25           O  
+HETATM  847  O   HOH A  25      11.884   7.842  -6.233  1.00 38.69           O  
+HETATM  848  O   HOH A  26      23.640  12.975  18.249  1.00 35.24           O  
+HETATM  849  O   HOH A  27      35.569   3.712   1.877  1.00 42.92           O  
+HETATM  850  O   HOH A  28      18.274  23.612   0.465  1.00 39.95           O  
+HETATM  851  O   HOH A  29      24.746   8.123 -10.985  1.00 37.86           O  
+HETATM  852  O   HOH A  30      32.259  -0.158   7.189  1.00 30.86           O  
+HETATM  853  O   HOH A  31      29.663  16.456   9.782  1.00 34.61           O  
+HETATM  854  O   HOH A  32      31.478   6.891  -9.733  1.00 47.59           O  
+HETATM  855  O   HOH A  33      25.973  -2.645   3.966  1.00 39.45           O  
+HETATM  856  O   HOH A  34      32.385  10.779   9.229  1.00 44.94           O  
+HETATM  857  O   HOH A  35      30.882  16.121   1.133  1.00 41.64           O  
+HETATM  858  O   HOH A  36      28.836   7.971 -11.799  1.00 46.57           O  
+HETATM  859  O   HOH A  37      30.382  16.040   6.729  1.00 36.89           O  
+HETATM  860  O   HOH A  38      33.882  14.126  11.264  1.00 39.80           O  
+HETATM  861  O   HOH A  39      34.703   8.058  12.204  1.00 48.29           O  
+HETATM  862  O   HOH A  40      18.832   7.405  14.667  1.00 42.59           O  
+HETATM  863  O   HOH A  41      23.325   2.019  -7.479  1.00 43.70           O  
+HETATM  864  O   HOH A  42       8.101   9.238   3.755  1.00 42.48           O  
+HETATM  865  O   HOH A  43      25.348   7.791  20.671  1.00 41.37           O  
+HETATM  866  O   HOH A  44      13.925   2.663  -2.484  1.00 39.31           O  
+HETATM  867  O   HOH A  45      15.519  20.990 -11.997  1.00 48.49           O  
+HETATM  868  O   HOH A  46      31.317  13.919   8.023  1.00 58.96           O  
+HETATM  869  O   HOH A  47      34.866   5.904  13.690  1.00 47.04           O  
+HETATM  870  O   HOH A  48      11.462   5.392  -3.635  1.00 47.26           O  
+HETATM  871  O   HOH A  49      20.819  20.553  11.786  1.00 52.14           O  
+HETATM  872  O   HOH A  50      16.995  13.872  13.748  1.00 38.57           O  
+HETATM  873  O   HOH A  51      19.394  18.316  11.315  1.00 38.90           O  
+HETATM  874  O   HOH A  52      31.627  16.185  20.706  1.00 50.13           O  
+HETATM  875  O   HOH A  53       9.396   4.571   1.380  1.00 52.86           O  
+MASTER      309    0    0    4   11    0    0    6  866    1    0   10          
+END                                                                             

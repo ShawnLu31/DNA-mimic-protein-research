@@ -1,0 +1,14 @@
+{
+  "negative": [
+    "UBIQUITIN", "SUMO", "1XHD", "1DLY", "1T3Y", "4BPY", "5LDA", "3QF2", "5CWK",
+    "1QFT", "5OLL", "6VAN", "5VEG", "5M2P", "6R3M", "4QBB", "2OOB", "2CE0", "4RZ9", "6TRK",
+    "1DUS", "5FA8", "4HLB", "5Z0W", "6XAZ", "4J7Z", "5J0C", "6RYG", "1JL1", "2XNR"
+  ],
+  "positive": [
+    "DMP19_18", "HI1450", "GAM", "Arn_dimer", "OCR_dimer", "MFPA", "NuiA", "AcrF10", "DinI", "p56", "AcrF2", 
+    "AcrIIA4", "UGI", "ICP11", "Abba", "SAUGI", "CarSnew", "ArdA", "DMP12"
+  ],
+  "two_chain": [
+    "5LDA", "2OOB", "5Z0W"
+  ]
+}
